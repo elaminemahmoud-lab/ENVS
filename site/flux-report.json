@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-11-29T08:54:36.381Z",
+  "checkedAt": "2026-11-29T17:57:44.025Z",
   "media": {
     "status": "ok",
     "items": [
       {
-        "title": "Tourisme en Algérie : 294 projets hôteliers, dont 183 sur des terrains privés - Algerie360",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGEtRV9WbjZBZTU2VV9RQVk4ZFpXV2FadTVFQy0tb25VYlpUdVk4cWVzeGdLQnp6YXdzbHpnc281MENuOFQ5UFZyRF9hcjhsbnZCQzJ3SnJCbC1DTTVXcUFNUzh1eHV4RGdtY2FkR28ySzR6dU9aV2tBZElncVFzMW43S2U?oc=5",
-        "source": "Algerie360",
-        "publisherUrl": "https://www.algerie360.com/",
-        "date": "2026-10-03T07:00:00.000Z",
+        "title": "Algérie : une nouvelle plateforme numérique pour les agences de voyages testée dans six wilayas - Voyagerdz",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTYXFDMm93N0VoRURIaV9oUWJyYnFIa2tTZjlrZmROcS1fQ0hRWEN0ZThyM21PMU1GUVlJVFBLSnVwRmtGREFSQVlodGxPNGJPMUY0SDgxRGdyTV9mUTJVbUptS1FONFJEdFZkOXJlM25VaE41aGc?oc=5",
+        "source": "Voyagerdz",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-11-26T09:20:25.000Z",
         "isNew": true
       },
       {
@@ -17,7 +17,7 @@
         "source": "Voyagerdz",
         "publisherUrl": "https://voyagerdz.com/",
         "date": "2026-10-02T07:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Développement du tourisme : l'Algérie progresse de quatre places, selon l'indice 2026 du WEF - Algerie Eco",
@@ -42,12 +42,12 @@
       "status": "ok",
       "items": [
         {
-          "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdUZGFObmRIOWQyYzd0RHdJUjNtaGZvcmZuaTJlMnBBcXBjLU1iN3F1Q2JnUHZxQWo3cEtXM3NTMDByOHhWMm5IT2JnR2hodjdGeVhFZ0NHVDFJckY1WHBhYmZ0bldNRXhrby1RM3NIY0FuUXY3cTM4VkhULXZxOHhpeFBlWHIzTjVlZEt2TUVSTFNmS3hXbXl1QnMyNWhqZ0VZeXpoeW4?oc=5",
-          "source": "Algerie Eco",
-          "publisherUrl": "https://algerie-eco.com/",
-          "date": "2026-11-26T16:48:40.000Z",
-          "isNew": false
+          "title": "Air Algérie : des billets à prix cassés pour les vacances d’hiver 2026 - TSA - Tout Sur l'Algérie",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1E3NEc4UGpkYkx4cHZMWFcxRmZjNTN0TTh1WUlJQjE1ZnVWVVFaT2MwNU0yeTcxSDAtOERCem4tTzFfRnBwRlZSNVhFOWFnRjlzNkM3akNkX3lzZXBnLTJrSW0ybDJ0cTRmcVBGaEUyaDktaW5tVV96QUpiWnB3alB3bGNKWlE0RDF5MXhKLUhySVhYNEppSGcyVDQ?oc=5",
+          "source": "TSA - Tout Sur l'Algérie",
+          "publisherUrl": "https://www.tsa-algerie.com/",
+          "date": "2026-11-27T17:35:03.000Z",
+          "isNew": true
         },
         {
           "title": "Air Algérie casse les prix : jusqu’à 50 % de remise sur les vols internationaux - Algerie360",
@@ -79,7 +79,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-11-16T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie lance une promotion vers Amman à partir de 63 500 dinars - Voyagerdz",
@@ -87,7 +87,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-11-05T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
