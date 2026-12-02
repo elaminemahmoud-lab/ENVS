@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T16:14:53.817Z",
+  "checkedAt": "2026-12-02T13:57:56.366Z",
   "media": {
     "status": "ok",
     "items": [
@@ -10,6 +10,14 @@
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-11-21T08:00:00.000Z",
         "isNew": false
+      },
+      {
+        "title": "Tunisie : les critiques se multiplient à l’égard des touristes algériens - TSA - Tout Sur l'Algérie",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQck9BZVcyT2NFV0ZVTk9FNDg3ZWZqa0NkTUJ5bVlwWU96U2g3R3RRODNaa2tjSjJjY3hZTHExY1ZmYlFPWXBzbG1nbTBMUUhvampOS1BMRHhLdlZXcDJtVncxT2xkODI5LUpHeGRySE9qY3ZiVVNCcXhNSVNCRGNkcnVLM3JJMzFNWnFVai1KUVlLN3I5OHBsOE9tWjBwN0k?oc=5",
+        "source": "TSA - Tout Sur l'Algérie",
+        "publisherUrl": "https://www.tsa-algerie.com/",
+        "date": "2026-11-18T08:00:00.000Z",
+        "isNew": true
       },
       {
         "title": "L’Algérie envisage de réduire les frais de visa pour attirer plus de touristes étrangers - TSA - Tout Sur l'Algérie",
@@ -106,12 +114,12 @@
           "isNew": false
         },
         {
-          "title": "Black Friday : Vueling propose 30 % de réduction sur les vols vers l’Algérie - Voyagerdz",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5va0czcmJEZXNHcGdNd1BWWEhfWDF2QWlPMGh3cUtKQld1MGtlZ2VKLXhpcEV0MXNTMlBla3FobXF5b0pVeEFaSFdxMElCZkRfWm81NjNCdW0za3FrX1FVaTJyZ0pkaG9pQzhzSWY0X1VMdENvUFU3SkdKMW1wTHc?oc=5",
-          "source": "Voyagerdz",
-          "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-11-24T10:05:27.000Z",
-          "isNew": false
+          "title": "Nouvelair Black Friday : -30 % sur tous les vols, dont l’Algérie et la France - Visas & Voyages Algérie",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQUdjcjBmVzUzRFo3V0R6cGZGc3NWT3lLQUdVcWVGNGFxVUZtaW5yT2kxX0RPLXJTRmVfODE0R283TWhkYzM4MlVUT0RvUWRXLWNaSTVzMUtZWlJsWWI5Szd6NnVRUWJyX1V4OXVpejFLaXhUXzdRYTFhbkNheFBrS1g0M2VvcmRicUU5cGg4TzhVdWpTUUpNcWlnYjgzRDNCRmc?oc=5",
+          "source": "Visas & Voyages Algérie",
+          "publisherUrl": "https://www.visa-algerie.com/",
+          "date": "2026-11-17T08:00:00.000Z",
+          "isNew": true
         }
       ]
     },
@@ -132,7 +140,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-10-24T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Visa à l’arrivée à Djanet : les 5 étapes et les tarifs pour visiter le Sahara algérien - Algerie360",
@@ -148,7 +156,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-15T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Algériens à l’étranger : un réseau accusé de délivrer illégalement des passeports contre de l’argent - Visas & Voyages Algérie",
@@ -156,7 +164,7 @@
           "source": "Visas & Voyages Algérie",
           "publisherUrl": "https://www.visa-algerie.com/",
           "date": "2026-09-15T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Aéroport d’Alger : il voyageait avec un passeport diplomatique volé et un faux visa - Visas & Voyages Algérie",
