@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T09:11:48.836Z",
+  "checkedAt": "2026-12-05T18:08:13.407Z",
   "sources": [
     {
       "name": "Ziguade Travel",
@@ -48,7 +48,8 @@
       "url": "https://kabylie-voyage.com/contact/",
       "kind": "Agence",
       "group": "agences",
-      "status": "unchanged"
+      "status": "error",
+      "error": "Délai de réponse dépassé"
     },
     {
       "name": "M’Zab Tours",
@@ -83,7 +84,8 @@
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
       "kind": "Innovation",
       "group": "technologie",
-      "status": "changed"
+      "status": "error",
+      "error": "Connexion impossible"
     },
     {
       "name": "France Diplomatie · Entrée en Algérie",
@@ -101,6 +103,16 @@
     }
   ],
   "changes": [
+    {
+      "name": "Nomade Aventure · Algérie",
+      "url": "https://www.nomade-aventure.com/voyage-algerie",
+      "at": "2026-12-05T18:08:13.407Z"
+    },
+    {
+      "name": "TourRadar · Algérie",
+      "url": "https://www.tourradar.com/d/algeria",
+      "at": "2026-12-05T18:08:13.407Z"
+    },
     {
       "name": "APS · Innovation touristique",
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
@@ -240,16 +252,6 @@
       "name": "Algérie Tours · Oran et Alger",
       "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
       "at": "2026-12-03T16:40:32.923Z"
-    },
-    {
-      "name": "Algérie Tours",
-      "url": "https://www.algerie-tours.com/nos-circuits/",
-      "at": "2026-12-03T16:40:32.923Z"
-    },
-    {
-      "name": "APS · Innovation touristique",
-      "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
-      "at": "2026-12-02T13:57:38.813Z"
     }
   ]
 }
