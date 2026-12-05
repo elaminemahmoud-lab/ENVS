@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T01:03:47.066Z",
+  "checkedAt": "2026-12-05T09:12:08.329Z",
   "media": {
     "status": "ok",
     "items": [
@@ -16,7 +16,7 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHVRdkR0eWFNLXk2S2F4UWZ0LTJKWE93Ym1Oc1lNaVhPWnNfX1IwNHRVYTJYZW1oMy0yR24zcDlxWUhNSFIyMjdIeXBwUkEyUFRzaWotTy00YVllamtzaF9SMENnYm1oVVN6MXQyb1FYa3FMSkdVVUNUcktYNHlBRklBQ1dLb1JZRl80dDVFU2w4ZUVxSEx0M21uTUVQVlFQeTJNX2FDcGY5VnZ1Q1Jicnd4Zw?oc=5",
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-03T18:57:37.000Z",
+        "date": "2026-12-03T18:57:59.000Z",
         "isNew": false
       },
       {
@@ -25,7 +25,7 @@
         "source": "TSA - Tout Sur l'Algérie",
         "publisherUrl": "https://www.tsa-algerie.com/",
         "date": "2026-11-21T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme en Algérie : le gouvernement présente des opportunités d’investissement à la diaspora - Diasporas",
@@ -33,7 +33,7 @@
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-11-21T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tunisie : les critiques se multiplient à l’égard des touristes algériens - TSA - Tout Sur l'Algérie",
@@ -41,7 +41,7 @@
         "source": "TSA - Tout Sur l'Algérie",
         "publisherUrl": "https://www.tsa-algerie.com/",
         "date": "2026-11-18T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme thermal en Algérie : les stations et les bains traditionnels ont attiré plus de 3,1 millions de curistes et de visiteurs en 2025 - Algerie Eco",
@@ -49,7 +49,7 @@
         "source": "Algerie Eco",
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-10-26T07:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Concours national de la meilleure innovation touristique intelligente: 11 projets primés | Algérie Presse Service - وكالة الأنباء الجزائرية",
@@ -57,7 +57,7 @@
         "source": "وكالة الأنباء الجزائرية",
         "publisherUrl": "https://www.aps.dz/",
         "date": "2026-10-16T07:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme et diaspora : pourquoi l’Algérie engrange moins de devises que la Tunisie - TSA - Tout Sur l'Algérie",
@@ -65,7 +65,7 @@
         "source": "TSA - Tout Sur l'Algérie",
         "publisherUrl": "https://www.tsa-algerie.com/",
         "date": "2026-10-06T07:00:00.000Z",
-        "isNew": true
+        "isNew": false
       }
     ]
   },
@@ -95,7 +95,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-04T19:14:53.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Promotion Ramadan 2027 : Air Algérie propose des billets Montréal-Alger dès 790 $ - Voyagerdz",
@@ -103,7 +103,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-02T19:17:11.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie : la promotion Ramadan 2027 disparaît du site, une nouveauté annoncée - Voyagerdz",
@@ -111,7 +111,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-01T10:06:04.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Ramadan 2027 : Air Algérie casse les prix pour la diaspora - Visas & Voyages Algérie",
