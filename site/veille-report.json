@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T08:29:24.573Z",
+  "checkedAt": "2026-12-07T22:59:02.405Z",
   "sources": [
     {
       "name": "Ziguade Travel",
@@ -13,21 +13,21 @@
       "url": "https://www.algerie-tours.com/nos-circuits/",
       "kind": "Circuits",
       "group": "agences",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "name": "Algérie Tours · Oran et Alger",
       "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
       "kind": "Circuit",
       "group": "agences",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "name": "Algérie Tours · Aurès et oasis",
       "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
       "kind": "Circuit",
       "group": "agences",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "name": "Essendilène Voyages",
@@ -48,7 +48,8 @@
       "url": "https://kabylie-voyage.com/contact/",
       "kind": "Agence",
       "group": "agences",
-      "status": "unchanged"
+      "status": "error",
+      "error": "Délai de réponse dépassé"
     },
     {
       "name": "M’Zab Tours",
@@ -69,7 +70,7 @@
       "url": "https://www.nomade-aventure.com/voyage-algerie",
       "kind": "Agence concurrente",
       "group": "concurrence",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "name": "Terres d’Aventure · Algérie",
@@ -101,6 +102,31 @@
     }
   ],
   "changes": [
+    {
+      "name": "APS · Innovation touristique",
+      "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
+      "at": "2026-12-07T22:59:02.405Z"
+    },
+    {
+      "name": "TourRadar · Algérie",
+      "url": "https://www.tourradar.com/d/algeria",
+      "at": "2026-12-07T22:59:02.405Z"
+    },
+    {
+      "name": "Algérie Tours · Aurès et oasis",
+      "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
+      "at": "2026-12-07T22:59:02.405Z"
+    },
+    {
+      "name": "Algérie Tours · Oran et Alger",
+      "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
+      "at": "2026-12-07T22:59:02.405Z"
+    },
+    {
+      "name": "Algérie Tours",
+      "url": "https://www.algerie-tours.com/nos-circuits/",
+      "at": "2026-12-07T22:59:02.405Z"
+    },
     {
       "name": "APS · Innovation touristique",
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
@@ -225,31 +251,6 @@
       "name": "Nomade Aventure · Algérie",
       "url": "https://www.nomade-aventure.com/voyage-algerie",
       "at": "2026-12-05T01:03:25.902Z"
-    },
-    {
-      "name": "TourRadar · Algérie",
-      "url": "https://www.tourradar.com/d/algeria",
-      "at": "2026-12-05T01:03:25.902Z"
-    },
-    {
-      "name": "Algérie Tours · Aurès et oasis",
-      "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
-      "at": "2026-12-05T01:03:25.902Z"
-    },
-    {
-      "name": "Algérie Tours · Oran et Alger",
-      "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
-      "at": "2026-12-05T01:03:25.902Z"
-    },
-    {
-      "name": "Algérie Tours",
-      "url": "https://www.algerie-tours.com/nos-circuits/",
-      "at": "2026-12-05T01:03:25.902Z"
-    },
-    {
-      "name": "France Diplomatie · Sécurité",
-      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-securite",
-      "at": "2026-12-04T18:06:18.563Z"
     }
   ]
 }

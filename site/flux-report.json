@@ -1,8 +1,16 @@
 {
-  "checkedAt": "2026-12-07T08:29:39.283Z",
+  "checkedAt": "2026-12-07T22:59:34.505Z",
   "media": {
     "status": "ok",
     "items": [
+      {
+        "title": "Tourisme en Algérie : Illizi facilite l’arrivée des touristes étrangers avec un nouveau dispositif - Voyagerdz",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT04wZlA0TV9xZUhxMTZYSnREalBPR09MZ2lCR3F1S04zYjFwa0U0RVhZeEFQdmsyUzlIcXpCM09ZOFNtd2VfODN5VURIVVFtd1c0UXVxUHB2dUhqQjEwS3NETFNJVi1rblJQaF9vaTkyVzAwZnBpMkJsVnV6QWtKbQ?oc=5",
+        "source": "Voyagerdz",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-07T10:41:06.000Z",
+        "isNew": true
+      },
       {
         "title": "L'artisanat, un levier essentiel pour renforcer l'attractivité touristique de l'Algérie - وكالة الأنباء الجزائرية",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONHdnVXBWNUZ5ZDVEaHpEVjlXR3U2V3dTSXdPUXA4S1JybW5UbTlNRE05UjROeGFGWUNxMkhCTG8wNEhtSG44SWdlcF9lRk10bGMwR194X05mckd1ODUxelNqU2ZRUzNkRU5BN1JBYk85TE8wcTE4aHBqa2o3ckdJWjhYc1dYZ05EQ0FrYUVRY0FGVEtEdlVrcXN2bUs2TTlUcGpOQUtoRFVhNEtqdlRRdWdreTIxX2h0V2ZFNzNuWWJ3eTZYdVBvRHExd2hUbVl5VzZCbmR5UDliaFZOVzUw?oc=5",
@@ -36,6 +44,14 @@
         "isNew": false
       },
       {
+        "title": "Tourisme de croisière en Algérie : 5 sites incontournables à Alger et Tipaza - TSA - Tout Sur l'Algérie",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1NESVVVVi0yQWhGbUE3M01BUkQyX1NtLXlrZ0VzQ0VUYWFwam52b2dobmJBMThuUXVwdEY1SlRRU0VfbXV1NHE2SFlFTEIwRXVucHg1SkFaVVhiVzN1cEU4UC1fODlGc3ZHNXFUODhnZkFEamttRGk0alpVbUFoeGhkbEV5cjJaQllBeUpzZThCVW1saGRLNHRpTEFISzJrNnlzNHh3?oc=5",
+        "source": "TSA - Tout Sur l'Algérie",
+        "publisherUrl": "https://www.tsa-algerie.com/",
+        "date": "2026-11-25T08:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Tourisme : l’Algérie vise 8 millions de visiteurs en 2029 et mobilise sa diaspora - TSA - Tout Sur l'Algérie",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejg2LXlZd05oNXlad0gtWXJZQ1o4cFBLUm1fSUlyWXQzM1VjT1d4S0hLMkRBbGF1eUxHcl9rd0pxcjFuZjExZGdOOFc2V2JxQW9VSnJzajk5TlpMcDZ1RVFRb0l4N2pISHJhV196aW1oOGtoNXdQd00yQi1GVjN5NklOalJaZVZIWlBEZUUzTjNYQ0Y0R01ia3FKNEF3NWs5bkt0UU0zX1NURUU?oc=5",
         "source": "TSA - Tout Sur l'Algérie",
@@ -50,22 +66,6 @@
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-11-21T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Tunisie : les critiques se multiplient à l’égard des touristes algériens - TSA - Tout Sur l'Algérie",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQck9BZVcyT2NFV0ZVTk9FNDg3ZWZqa0NkTUJ5bVlwWU96U2g3R3RRODNaa2tjSjJjY3hZTHExY1ZmYlFPWXBzbG1nbTBMUUhvampOS1BMRHhLdlZXcDJtVncxT2xkODI5LUpHeGRySE9qY3ZiVVNCcXhNSVNCRGNkcnVLM3JJMzFNWnFVai1KUVlLN3I5OHBsOE9tWjBwN0k?oc=5",
-        "source": "TSA - Tout Sur l'Algérie",
-        "publisherUrl": "https://www.tsa-algerie.com/",
-        "date": "2026-11-18T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Algérie : « Ce voyage a été le meilleur de toute ma vie », témoigne un étudiant américain - Voyagerdz",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBZkpRNnY3U0ZFOXVUMmwzbjluRUdqY2ZBX2RyNUVHMjNFdEd5dXY3N1Z4V1I0eGNYS0Z0RUlFYVlneVVESDUwVnVtMmV6WVBsc3FRNjU2dHZkOGVyV0l2X2lmcUJBeVFOczdOUnNrRVhFQTZDMTZ2Vw?oc=5",
-        "source": "Voyagerdz",
-        "publisherUrl": "https://voyagerdz.com/",
-        "date": "2026-11-17T08:00:00.000Z",
-        "isNew": true
       }
     ]
   },
@@ -90,11 +90,11 @@
       "status": "ok",
       "items": [
         {
-          "title": "Vols vers l'Algérie : les prix des billets s'envolent en décembre - Diasporas",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTNIa2xFWk5tLTJoeGpockdmR3RXYkhqSXdIYW16dWF1aVpQektYMkg4MUUtSkxMQllrby1ZUVNRTG5IVnhJQzVfSHFnOHdHY0xrbjUtSG9HVEEzZXRURG1Hbi0tTm5XLWhmS0JmYWlmTmZ2VEd5SDl5eUVQbDBCemlBWmpfZWRXRXQtTm13NDdZWXRRVEliek9TRjRqSHJLVHFSejEyWVpSUW8?oc=5",
-          "source": "Diasporas",
-          "publisherUrl": "https://diasporas.tsa-algerie.com/",
-          "date": "2026-12-06T12:39:22.000Z",
+          "title": "Hôtels en Tunisie : réductions jusqu'à 50 %, nuitées offertes… les bons plans pour les Algériens - Visas & Voyages Algérie",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1BEY3FERHd3bFhET1ctdWVucVFTVUoyOWxOdGVYRnEybG9OeUVnOHlJT1plWHZaOVpkS1h4eXJPaTItTDVudXMwdFNxbG9kcEo1b01rbjJKWURSbGxOWFB5X0JUNFZPUXJNbklxSGtwV3lrUEFmcjg3aVJGMTBsZ2g5TzJFdE92ZHMyUFpDazZMd3pZQ2hrVF9CQjZRdWRNcElGU1JOb3RabXZGV2JXQnZ6NmtpMzRJMHVn?oc=5",
+          "source": "Visas & Voyages Algérie",
+          "publisherUrl": "https://www.visa-algerie.com/",
+          "date": "2026-12-07T19:35:31.000Z",
           "isNew": true
         },
         {
@@ -104,6 +104,14 @@
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-04T19:14:53.000Z",
           "isNew": false
+        },
+        {
+          "title": "Ramadan 2027 : Air Algérie casse les prix pour la diaspora - Visas & Voyages Algérie",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObTlvZWI4Mm41RjdGeU03elBmbGZfZ2RZU1h4dEFoQ0NZUVM1QW80VGtOZzJ5TnQySS11MDVOYTZxWjNXVGRSbjVzUzVDb2NXWDBRRnpZMm4yYXZZZmxtYU5tMlFrQTdyMG9WeW5uaTl0ZlhnRG10MnNUVHQ2NGZlM2FwWEpKYnJic2ZPMHB5cw?oc=5",
+          "source": "Visas & Voyages Algérie",
+          "publisherUrl": "https://www.visa-algerie.com/",
+          "date": "2026-11-30T14:47:45.000Z",
+          "isNew": true
         },
         {
           "title": "Air Algérie casse les prix pour Ramadan 2027 - Diasporas",
@@ -119,7 +127,7 @@
           "source": "Algerie Eco",
           "publisherUrl": "https://algerie-eco.com/",
           "date": "2026-11-26T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Béjaia : l’hôtel Saldae lance une promotion automnale avec 20 % de réduction - Voyagerdz",
@@ -127,15 +135,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-11-16T08:00:00.000Z",
-          "isNew": true
-        },
-        {
-          "title": "Air Algérie relance une ligne internationale, avec une promotion - Visas & Voyages Algérie",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmtWRnQyeVpHbE1vdVRURTVSUXFQamw0aktSNEd3dXRURlMzX0pXNU5WajNXNzJkQlhoWHRIM3phaUNoWlNuY1JDYU02R043Sk1tX2tTcU5OQTdSakxEYmhRWDlHZExsZkl2RHdyazBNcEhuMTVEVzFuX3FvREhibjA4NGh3Q193NDYwTTl1enktSnd5TVRRQg?oc=5",
-          "source": "Visas & Voyages Algérie",
-          "publisherUrl": "https://www.visa-algerie.com/",
-          "date": "2026-11-11T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -149,14 +149,6 @@
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-10-28T07:00:00.000Z",
           "isNew": false
-        },
-        {
-          "title": "Algérie. Une agence de voyages promettait des visas : 64 victimes et 11 milliards de préjudice - Visas & Voyages Algérie",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVFPcmRnbWFCd3pXeG1GalNDWE02UGw0NGNLWTFkbnZjMFQ4UndHU2JyREJkWUpNa28zYllETV93eHVLZE5xMzNTQU1CRGtWVVVESUFXZl9oWmxvWFdZTU01c3lROHFnZ0ExRFZvT18wZmVsX1RuR2tzVVJ1OU1DQ04zOHRzck5ZNk9wQU1yOHlJWjhEZ1NIeW9Ja1A4Vi1Lc2lfMHVvQ3dSWmU2clVyTnVDUWlLbUR5SXliT3R3?oc=5",
-          "source": "Visas & Voyages Algérie",
-          "publisherUrl": "https://www.visa-algerie.com/",
-          "date": "2026-10-20T07:00:00.000Z",
-          "isNew": true
         },
         {
           "title": "Visa à l’arrivée à Djanet : les 5 étapes et les tarifs pour visiter le Sahara algérien - Algerie360",
