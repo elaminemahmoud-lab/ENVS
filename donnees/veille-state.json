@@ -2,62 +2,77 @@
   "pages": {
     "https://ziguadetravel.com/": {
       "hash": "4f76c285cd7bebfb6b2e7b1356d58471c2ff91d7ba2bafa39ef5f46f9ea603e7",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.algerie-tours.com/nos-circuits/": {
       "hash": "52684e8a992719af9127072c81ba16d2c28c3d914a8fe4390262b530eaaed62a",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://essendilene-voyages.com/Essendilene/accueilfr.html": {
       "hash": "c823cd2f517b54be54a7681351377633a5f302adcfb42d36af970b479b9c335a",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://fellaoucentour.dz/": {
       "hash": "f73699883836b870536f3c7a7adc44cfbc687950dfa50d9a17cb4fd59f7f413a",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://kabylie-voyage.com/contact/": {
       "hash": "14c4232453c68f91a2967896786cf0bf7604c4cb46d451beb2193581c3544ed8",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.tourradar.com/d/algeria": {
-      "hash": "57d6145b1b2c7763eae59b8797a1f734b6949281afa6973e58f1c610cd58b974",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "hash": "dbac31cc9e30936c98fb9cd7062d3e7b0bcd5a30ff2400b0aac78f4dea7fb8e7",
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.nomade-aventure.com/voyage-algerie": {
-      "hash": "393ed463c5f3cae0d3241e44db031fc5b50a8f322b747695c4211dadc14e8453",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "hash": "a3bb4f220a2b178ef4d835b752f3cfeea8bca49e4eab5e7688c1534d27fbbfaa",
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.terdav.com/ps-algerie/tp-circuit-accompagne": {
       "hash": "91fa0c2648ed17d077621c5cca099a9f2f3a2882fa192b8c7c669081d0fa17b2",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes": {
-      "hash": "1eaad943b5c8dadf477a7484ffa4801b262b87723d24b1c4bc8c46c9db18a331",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "hash": "ee0db0bd1d0a37f270aa162e0a5a456a8688da8b0a3fba6a0d0777982fdc3252",
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-entree-sejour": {
       "hash": "1d5cca65d7dcabc51abb3304f2c8845cea03c46754b5eab45b52a194ef6ba77c",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-securite": {
       "hash": "e3dd37041108b91e72d1007ccb633bbeb647cb13e4c87ef13fc3bda3a7a6b638",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/": {
       "hash": "8f89229f33cfba588c80346773c9af6c69b216a8629c5f56e5e48e07f3ec363a",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/": {
       "hash": "f439718f0e9f4971659704271ed1b5476515f57c884cb830cd02cfc770f36502",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     },
     "https://mzabtours.net/": {
       "hash": "91914edf6b29205419cbe22f829580afad2e89270d137766624129de0475af6c",
-      "checkedAt": "2026-12-09T05:54:25.230Z"
+      "checkedAt": "2026-12-09T21:16:50.651Z"
     }
   },
   "changes": [
+    {
+      "name": "APS · Innovation touristique",
+      "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
+      "at": "2026-12-09T21:16:50.651Z"
+    },
+    {
+      "name": "Nomade Aventure · Algérie",
+      "url": "https://www.nomade-aventure.com/voyage-algerie",
+      "at": "2026-12-09T21:16:50.651Z"
+    },
+    {
+      "name": "TourRadar · Algérie",
+      "url": "https://www.tourradar.com/d/algeria",
+      "at": "2026-12-09T21:16:50.651Z"
+    },
     {
       "name": "APS · Innovation touristique",
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
@@ -192,21 +207,6 @@
       "name": "TourRadar · Algérie",
       "url": "https://www.tourradar.com/d/algeria",
       "at": "2026-12-06T17:14:23.656Z"
-    },
-    {
-      "name": "APS · Innovation touristique",
-      "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
-      "at": "2026-12-06T07:45:20.493Z"
-    },
-    {
-      "name": "TourRadar · Algérie",
-      "url": "https://www.tourradar.com/d/algeria",
-      "at": "2026-12-06T07:45:20.493Z"
-    },
-    {
-      "name": "Algérie Tours · Oran et Alger",
-      "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
-      "at": "2026-12-06T07:45:20.493Z"
     }
   ]
 }

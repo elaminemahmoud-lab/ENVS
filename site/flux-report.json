@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-09T05:54:47.894Z",
+  "checkedAt": "2026-12-09T21:17:10.700Z",
   "media": {
-    "status": "ok",
+    "status": "error",
     "items": [
       {
         "title": "Tourisme : l'Algérie recommandée par le média irlandais RTÉ pour 2027 - Diasporas",
@@ -98,30 +98,6 @@
           "isNew": false
         },
         {
-          "title": "Promotion Ramadan 2027 : Air Algérie propose des billets Montréal-Alger dès 790 $ - Voyagerdz",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nMm8zdWp3Y1dlZTFtVEp0a3ZKVVl5cEdocV9BdWp2YVRsWEItUEFSSzFTV1JOVU9rdDRzX3NNb21LZ3NZamJienRodUFMNnY5cXJuVUNuRk04R2Z6YjVNdVA4NVdTUnQwWUQzOU9IWFh3RW83ZlV5Rl9QZEk?oc=5",
-          "source": "Voyagerdz",
-          "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-12-02T19:17:11.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Air Algérie : la promotion Ramadan 2027 disparaît du site, une nouveauté annoncée - Voyagerdz",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd1ZTdmNubmpJSzg1cEhLb3NlVXpVb29pdG0zYnNac1ZQa2ZNQnM1aGRGNWc1R0p3cl84NEluRHZ4WS1LYXJUV3hYbGtlTmt1Z09sU2tnOUtvOXVmZXl5Nm5fMDhUc2hodlFiZHA1aHF6OTh2YzFkSDdISTc?oc=5",
-          "source": "Voyagerdz",
-          "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-12-01T10:06:04.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Air Algérie : une promotion spéciale Ramadan 2027 avec 50 % de réduction - Voyagerdz",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpQWk1yb3VaSjBWNl9tQ0h4SGlrTjNRQkZLRTlMM1l6Z1ZETnN4WjN1eGlIRl9fXzZCM0FYWVI1V1hnUnZHUF84RTBhMmFHX0tnbDM0b3pPRDNMNTY1b2tNYm1FTHhPdnFud3YtWllyNUJxYzAzSkhROV9LQWdzcFpkT3hjMjNzY1Q2RmpFX2RER0Z6NlE?oc=5",
-          "source": "Voyagerdz",
-          "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-11-30T08:00:00.000Z",
-          "isNew": false
-        },
-        {
           "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdUZGFObmRIOWQyYzd0RHdJUjNtaGZvcmZuaTJlMnBBcXBjLU1iN3F1Q2JnUHZxQWo3cEtXM3NTMDByOHhWMm5IT2JnR2hodjdGeVhFZ0NHVDFJckY1WHBhYmZ0bldNRXhrby1RM3NIY0FuUXY3cTM4VkhULXZxOHhpeFBlWHIzTjVlZEt2TUVSTFNmS3hXbXl1QnMyNWhqZ0VZeXpoeW4?oc=5",
           "source": "Algerie Eco",
@@ -136,6 +112,30 @@
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-11-16T08:00:00.000Z",
           "isNew": false
+        },
+        {
+          "title": "Air Algérie : la « Super Promo » fait baisser les prix des billets vers l’Algérie - Voyagerdz",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnVjVUhsdUlHZkViZWZEanhWQnAxcmk1QklQdXI2T2s2U0F0SjdKZWZ2M3RVajBPZGZxNHJUQWdxdEVjTGd5WUExMHgyVklXUTkyQ1M2a0dONWxkdVF1TzViY0VLRUI1blI4STRacUlsNlBRc2RjUWtoTngzWjg2ZHRiR0RWOHNvS1NhQThfM2cwWm5zSEdDM2hyTFhfUQ?oc=5",
+          "source": "Voyagerdz",
+          "publisherUrl": "https://voyagerdz.com/",
+          "date": "2026-10-19T07:00:00.000Z",
+          "isNew": true
+        },
+        {
+          "title": "Air Algérie lance une offre « spéciale automne » sur ses vols internationaux - Voyagerdz",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEoxdDUyX2t0Q2UtS19waWpVTzRPOEd3U0wtRzFOQXc0Qldsa1REVUd0clpNSjk0cGx3TTFKV1l4cEtHTU5RUWJJVXlqUEFlNENfZmlpNFNtOEZhTWRhbDJEZnBjeHZabFgtZzQ0SmlXdkk0S0FvWDRKV0dpcWYwVXN4MXhrQkkwSENtdVZxQkhkSWl0QzlqdE9mMA?oc=5",
+          "source": "Voyagerdz",
+          "publisherUrl": "https://voyagerdz.com/",
+          "date": "2026-10-19T07:00:00.000Z",
+          "isNew": true
+        },
+        {
+          "title": "Air Algérie lance une promotion d’automne : jusqu’à 50 % de réduction sur les vols internationaux - Algerie360",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNE1jdHAtREM0ZmVickd0ZUdVb1pEUVlfSElJRUp3elRkNVppcUF5anRnNWJjaC1WeEs4Si14SjI0T09lU3ljQ3M5MTJNTkRlVlNwOE9WcmIzeVpiMEtfTk5QNDBZMmoxNEJnT29QMURxY1NfSzNpdHRPODNTM0h3RUNjSQ?oc=5",
+          "source": "Algerie360",
+          "publisherUrl": "https://www.algerie360.com/",
+          "date": "2026-10-19T07:00:00.000Z",
+          "isNew": true
         }
       ]
     },
@@ -156,7 +156,7 @@
           "source": "Visas & Voyages Algérie",
           "publisherUrl": "https://www.visa-algerie.com/",
           "date": "2026-10-20T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Visa à l’arrivée à Djanet : les 5 étapes et les tarifs pour visiter le Sahara algérien - Algerie360",
