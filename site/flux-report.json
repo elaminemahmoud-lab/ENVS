@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-08T20:34:03.965Z",
+  "checkedAt": "2026-12-09T05:54:47.894Z",
   "media": {
     "status": "ok",
     "items": [
       {
-        "title": "Tourisme : l'Algérie recommandée par le média irlandais RTÉ pour 2027 - TSA - Tout Sur l'Algérie",
+        "title": "Tourisme : l'Algérie recommandée par le média irlandais RTÉ pour 2027 - Diasporas",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXhGZHhMc3lhSFRtSEx6MThNQ1EycE5HN05TNm1CSjVKVWdfcnhMcW9OeVhxdnB6Y2h2cXRRdl85SnFXQ2FhV3J3bEV4M0s2alctZE9DNmZTU1NKSHpJOHJQM2x2c2FqT3g2dVF3T0tLdUtMTnpVRTM0OUdpTDhiMU1acVV5S2tzTjN5eDhac2tRWC1TbGc?oc=5",
-        "source": "TSA - Tout Sur l'Algérie",
+        "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-08T17:26:34.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
-        "title": "Algeria Tourism Guide (ATG) : la plateforme qui veut faciliter les séjours en Algérie - TSA - Tout Sur l'Algérie",
+        "title": "Algeria Tourism Guide (ATG) : la plateforme qui veut faciliter les séjours en Algérie - Diasporas",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGI0THY1a0hyR3BqQ2UwaW1TbzBQa0lTMjdCYXRnbUY2UE0zRngxREFyX21GNkdRYUdkX2RKUGlSc0ZzRnVtVWcySnpheTFMdmEzc1BDeEhDcEc2MjJfdlFVLVlvVXlYVGNDdGItVmhrUFMzQjlIbkNUU2pVRWNseTBHRFp6V0hVNGk4YjVKal84c0NsX3ltcldYT0NUUjc0dGVfQmVRdlVsRTk3VU9xMzBfOHhDLWp6NEFuZ3B4TEVLX0lmbWc?oc=5",
-        "source": "TSA - Tout Sur l'Algérie",
+        "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-08T15:23:49.000Z",
-        "isNew": true
+        "date": "2026-12-08T15:25:57.000Z",
+        "isNew": false
       },
       {
         "title": "L'artisanat, un levier essentiel pour renforcer l'attractivité touristique de l'Algérie - وكالة الأنباء الجزائرية",
@@ -95,7 +95,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-04T19:14:53.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Promotion Ramadan 2027 : Air Algérie propose des billets Montréal-Alger dès 790 $ - Voyagerdz",
@@ -103,7 +103,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-02T19:17:11.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie : la promotion Ramadan 2027 disparaît du site, une nouveauté annoncée - Voyagerdz",
@@ -111,7 +111,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-01T10:06:04.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie : une promotion spéciale Ramadan 2027 avec 50 % de réduction - Voyagerdz",
@@ -119,7 +119,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-11-30T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
@@ -149,6 +149,14 @@
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-10-28T07:00:00.000Z",
           "isNew": false
+        },
+        {
+          "title": "Algérie. Une agence de voyages promettait des visas : 64 victimes et 11 milliards de préjudice - Visas & Voyages Algérie",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVFPcmRnbWFCd3pXeG1GalNDWE02UGw0NGNLWTFkbnZjMFQ4UndHU2JyREJkWUpNa28zYllETV93eHVLZE5xMzNTQU1CRGtWVVVESUFXZl9oWmxvWFdZTU01c3lROHFnZ0ExRFZvT18wZmVsX1RuR2tzVVJ1OU1DQ04zOHRzck5ZNk9wQU1yOHlJWjhEZ1NIeW9Ja1A4Vi1Lc2lfMHVvQ3dSWmU2clVyTnVDUWlLbUR5SXliT3R3?oc=5",
+          "source": "Visas & Voyages Algérie",
+          "publisherUrl": "https://www.visa-algerie.com/",
+          "date": "2026-10-20T07:00:00.000Z",
+          "isNew": true
         },
         {
           "title": "Visa à l’arrivée à Djanet : les 5 étapes et les tarifs pour visiter le Sahara algérien - Algerie360",
