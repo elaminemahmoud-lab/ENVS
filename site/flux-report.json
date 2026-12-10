@@ -1,8 +1,16 @@
 {
-  "checkedAt": "2026-12-09T21:17:10.700Z",
+  "checkedAt": "2026-12-10T09:46:18.412Z",
   "media": {
-    "status": "error",
+    "status": "ok",
     "items": [
+      {
+        "title": "Air Algérie : Mascate et Séoul, deux nouvelles possibilités de voyage via Doha - Algerie Eco",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOGc1dGZvdTExUkRZWTdDX250RnFmdWU2dnE0MzRMMm01OW5zeHZHa0tmRWkweldScGlsZjFnSEVtdlM0ZUNzSHQwNWR5UXZVQVpsUW5vb2xhSmFTTTQtcFZDZ2gwVjBILUUyRmRtM1JkeUdaQk9xZnZCdmVJS1gzcXpVcDh6RDd4X3BnbE5vQTdzMUR0WDBXUDhEY0dPMzFSWmQtU2p6eTZfcXJUQWhDZQ?oc=5",
+        "source": "Algerie Eco",
+        "publisherUrl": "https://algerie-eco.com/",
+        "date": "2026-12-09T18:04:25.000Z",
+        "isNew": true
+      },
       {
         "title": "Tourisme : l'Algérie recommandée par le média irlandais RTÉ pour 2027 - Diasporas",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXhGZHhMc3lhSFRtSEx6MThNQ1EycE5HN05TNm1CSjVKVWdfcnhMcW9OeVhxdnB6Y2h2cXRRdl85SnFXQ2FhV3J3bEV4M0s2alctZE9DNmZTU1NKSHpJOHJQM2x2c2FqT3g2dVF3T0tLdUtMTnpVRTM0OUdpTDhiMU1acVV5S2tzTjN5eDhac2tRWC1TbGc?oc=5",
@@ -36,7 +44,7 @@
         "isNew": false
       },
       {
-        "title": "L’Algérie bondit de 182 % dans les réservations d’un célèbre voyagiste britannique - Diasporas",
+        "title": "Tourisme : l'Algérie bondit de 182 % dans les réservations du voyagiste Explore Worldwide - Diasporas",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHVRdkR0eWFNLXk2S2F4UWZ0LTJKWE93Ym1Oc1lNaVhPWnNfX1IwNHRVYTJYZW1oMy0yR24zcDlxWUhNSFIyMjdIeXBwUkEyUFRzaWotTy00YVllamtzaF9SMENnYm1oVVN6MXQyb1FYa3FMSkdVVUNUcktYNHlBRklBQ1dLb1JZRl80dDVFU2w4ZUVxSEx0M21uTUVQVlFQeTJNX2FDcGY5VnZ1Q1Jicnd4Zw?oc=5",
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
@@ -44,27 +52,19 @@
         "isNew": false
       },
       {
+        "title": "L’Algérie participera au salon du tourisme de Madrid 2027 - Voyagerdz",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3cHRIcTg5S2RSRlBLQmU4VE5lX3ZIWlZ4cUl6OF83ZXVHODM3eDVhMVBEemRQY1NIVTVfTUQwMnN2OEQxcDVaT1gzdkRPdHh4T1RYbkgxOXZQWWxBTWdzSHhaZXRkZk0zOUN3cWg4NWo?oc=5",
+        "source": "Voyagerdz",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-02T07:42:27.000Z",
+        "isNew": true
+      },
+      {
         "title": "Tourisme de croisière en Algérie : 5 sites incontournables à Alger et Tipaza - TSA - Tout Sur l'Algérie",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1NESVVVVi0yQWhGbUE3M01BUkQyX1NtLXlrZ0VzQ0VUYWFwam52b2dobmJBMThuUXVwdEY1SlRRU0VfbXV1NHE2SFlFTEIwRXVucHg1SkFaVVhiVzN1cEU4UC1fODlGc3ZHNXFUODhnZkFEamttRGk0alpVbUFoeGhkbEV5cjJaQllBeUpzZThCVW1saGRLNHRpTEFISzJrNnlzNHh3?oc=5",
         "source": "TSA - Tout Sur l'Algérie",
         "publisherUrl": "https://www.tsa-algerie.com/",
         "date": "2026-11-25T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Tourisme : l’Algérie vise 8 millions de visiteurs en 2029 et mobilise sa diaspora - TSA - Tout Sur l'Algérie",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejg2LXlZd05oNXlad0gtWXJZQ1o4cFBLUm1fSUlyWXQzM1VjT1d4S0hLMkRBbGF1eUxHcl9rd0pxcjFuZjExZGdOOFc2V2JxQW9VSnJzajk5TlpMcDZ1RVFRb0l4N2pISHJhV196aW1oOGtoNXdQd00yQi1GVjN5NklOalJaZVZIWlBEZUUzTjNYQ0Y0R01ia3FKNEF3NWs5bkt0UU0zX1NURUU?oc=5",
-        "source": "TSA - Tout Sur l'Algérie",
-        "publisherUrl": "https://www.tsa-algerie.com/",
-        "date": "2026-11-21T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Tourisme en Algérie : le gouvernement présente des opportunités d’investissement à la diaspora - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd3JCR1ktOC14cXdNdlQwTTNNejBGNFU3RkdDTmlGOHpLZTV5aUhoNWRSVi1ZMTVkaHVVSG5HRjZwUmh6djFCWUxaS1FwZUNTSVpRenZNNDExYkxja2VabGlQai1RcHpCRk9WaGxjWG1UOUY5RUN2TVV5Umh3MzJQYVd4MU1LdWJlYll1QXFGTENWUW1SZ3lraVJQN2hQWmFPTW9nOUlJdlRhMGxvenQ3SjBB?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-11-21T08:00:00.000Z",
         "isNew": false
       }
     ]
@@ -98,6 +98,14 @@
           "isNew": false
         },
         {
+          "title": "Promotion Ramadan 2027 : Air Algérie propose des billets Montréal-Alger dès 790 $ - Voyagerdz",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nMm8zdWp3Y1dlZTFtVEp0a3ZKVVl5cEdocV9BdWp2YVRsWEItUEFSSzFTV1JOVU9rdDRzX3NNb21LZ3NZamJienRodUFMNnY5cXJuVUNuRk04R2Z6YjVNdVA4NVdTUnQwWUQzOU9IWFh3RW83ZlV5Rl9QZEk?oc=5",
+          "source": "Voyagerdz",
+          "publisherUrl": "https://voyagerdz.com/",
+          "date": "2026-12-02T19:17:11.000Z",
+          "isNew": true
+        },
+        {
           "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdUZGFObmRIOWQyYzd0RHdJUjNtaGZvcmZuaTJlMnBBcXBjLU1iN3F1Q2JnUHZxQWo3cEtXM3NTMDByOHhWMm5IT2JnR2hodjdGeVhFZ0NHVDFJckY1WHBhYmZ0bldNRXhrby1RM3NIY0FuUXY3cTM4VkhULXZxOHhpeFBlWHIzTjVlZEt2TUVSTFNmS3hXbXl1QnMyNWhqZ0VZeXpoeW4?oc=5",
           "source": "Algerie Eco",
@@ -119,7 +127,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-10-19T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie lance une offre « spéciale automne » sur ses vols internationaux - Voyagerdz",
@@ -127,15 +135,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-10-19T07:00:00.000Z",
-          "isNew": true
-        },
-        {
-          "title": "Air Algérie lance une promotion d’automne : jusqu’à 50 % de réduction sur les vols internationaux - Algerie360",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNE1jdHAtREM0ZmVickd0ZUdVb1pEUVlfSElJRUp3elRkNVppcUF5anRnNWJjaC1WeEs4Si14SjI0T09lU3ljQ3M5MTJNTkRlVlNwOE9WcmIzeVpiMEtfTk5QNDBZMmoxNEJnT29QMURxY1NfSzNpdHRPODNTM0h3RUNjSQ?oc=5",
-          "source": "Algerie360",
-          "publisherUrl": "https://www.algerie360.com/",
-          "date": "2026-10-19T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
@@ -149,6 +149,14 @@
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-10-28T07:00:00.000Z",
           "isNew": false
+        },
+        {
+          "title": "Voyage en 2026 : 55 destinations sans visa pour le passeport algérien, le guide essentiel - Voyagerdz",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3dTbzR3YjRXSF96RC1XaUpBb0dGeEhWWGhFR3BaY1BxZTA0RTYzVG5IUUJMRDJXcUdIcFczLS1xY0kzZTc0ZXF5WUpQWEl3cklZcWFrMkdjNHR4dVo3TWRjZGJmQVdjN2lQcFBVYkFzOEYtV0xmMktTVHpMUmRxYW11OHhuQXZQOEpvczFkU2ZKeE5kNUZFRFhFVFFMSTl5NHM0Vkk5cm9jU2I3Mnc?oc=5",
+          "source": "Voyagerdz",
+          "publisherUrl": "https://voyagerdz.com/",
+          "date": "2026-10-24T07:00:00.000Z",
+          "isNew": true
         },
         {
           "title": "Algérie. Une agence de voyages promettait des visas : 64 victimes et 11 milliards de préjudice - Visas & Voyages Algérie",
@@ -172,14 +180,6 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-15T07:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Aéroport d’Alger : il voyageait avec un passeport diplomatique volé et un faux visa - Visas & Voyages Algérie",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQUFjYTBxMUVORlNoRi1wR21nX0R5Q1pxdEtxTDFmdzRyaXNlT1p2anEwRWxGMWNjVl9EdTVEZGFzRlRxT0NCdjUyMDF6QS11SG0wVWUxX1dzaURXN0dnUjhVeGplanBIaGljRzc3U1VMeDQweDEyNTdqMEMwMzVJdFM3R0VSUDl5ZGFvdTIxRDNSU1JjNEhOQzcycHlkcUR0Y3B3SzgxZ01xZ2Rxb3hv?oc=5",
-          "source": "Visas & Voyages Algérie",
-          "publisherUrl": "https://www.visa-algerie.com/",
-          "date": "2026-09-12T07:00:00.000Z",
           "isNew": false
         }
       ]
