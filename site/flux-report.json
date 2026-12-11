@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T03:36:28.964Z",
+  "checkedAt": "2026-12-11T21:00:54.653Z",
   "media": {
     "status": "ok",
     "items": [
@@ -44,14 +44,6 @@
         "isNew": false
       },
       {
-        "title": "L’Algérie bondit de 182 % dans les réservations d’un célèbre voyagiste britannique - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHVRdkR0eWFNLXk2S2F4UWZ0LTJKWE93Ym1Oc1lNaVhPWnNfX1IwNHRVYTJYZW1oMy0yR24zcDlxWUhNSFIyMjdIeXBwUkEyUFRzaWotTy00YVllamtzaF9SMENnYm1oVVN6MXQyb1FYa3FMSkdVVUNUcktYNHlBRklBQ1dLb1JZRl80dDVFU2w4ZUVxSEx0M21uTUVQVlFQeTJNX2FDcGY5VnZ1Q1Jicnd4Zw?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-03T18:57:37.000Z",
-        "isNew": false
-      },
-      {
         "title": "Tourisme de croisière en Algérie : 5 sites incontournables à Alger et Tipaza - TSA - Tout Sur l'Algérie",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1NESVVVVi0yQWhGbUE3M01BUkQyX1NtLXlrZ0VzQ0VUYWFwam52b2dobmJBMThuUXVwdEY1SlRRU0VfbXV1NHE2SFlFTEIwRXVucHg1SkFaVVhiVzN1cEU4UC1fODlGc3ZHNXFUODhnZkFEamttRGk0alpVbUFoeGhkbEV5cjJaQllBeUpzZThCVW1saGRLNHRpTEFISzJrNnlzNHh3?oc=5",
         "source": "TSA - Tout Sur l'Algérie",
@@ -64,6 +56,14 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejg2LXlZd05oNXlad0gtWXJZQ1o4cFBLUm1fSUlyWXQzM1VjT1d4S0hLMkRBbGF1eUxHcl9rd0pxcjFuZjExZGdOOFc2V2JxQW9VSnJzajk5TlpMcDZ1RVFRb0l4N2pISHJhV196aW1oOGtoNXdQd00yQi1GVjN5NklOalJaZVZIWlBEZUUzTjNYQ0Y0R01ia3FKNEF3NWs5bkt0UU0zX1NURUU?oc=5",
         "source": "TSA - Tout Sur l'Algérie",
         "publisherUrl": "https://www.tsa-algerie.com/",
+        "date": "2026-11-21T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Tourisme en Algérie : le gouvernement présente des opportunités d’investissement à la diaspora - Diasporas",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd3JCR1ktOC14cXdNdlQwTTNNejBGNFU3RkdDTmlGOHpLZTV5aUhoNWRSVi1ZMTVkaHVVSG5HRjZwUmh6djFCWUxaS1FwZUNTSVpRenZNNDExYkxja2VabGlQai1RcHpCRk9WaGxjWG1UOUY5RUN2TVV5Umh3MzJQYVd4MU1LdWJlYll1QXFGTENWUW1SZ3lraVJQN2hQWmFPTW9nOUlJdlRhMGxvenQ3SjBB?oc=5",
+        "source": "Diasporas",
+        "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-11-21T08:00:00.000Z",
         "isNew": true
       }
@@ -103,7 +103,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-11-26T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Nouvelair Black Friday : -30 % sur tous les vols, dont l’Algérie et la France - Visas & Voyages Algérie",
@@ -111,7 +111,7 @@
           "source": "Visas & Voyages Algérie",
           "publisherUrl": "https://www.visa-algerie.com/",
           "date": "2026-11-17T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Béjaia : l’hôtel Saldae lance une promotion automnale avec 20 % de réduction - Voyagerdz",
@@ -127,7 +127,7 @@
           "source": "Diasporas",
           "publisherUrl": "https://diasporas.tsa-algerie.com/",
           "date": "2026-10-31T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie : la « Super Promo » fait baisser les prix des billets vers l’Algérie - Voyagerdz",
