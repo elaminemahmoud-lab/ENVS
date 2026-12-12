@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T21:00:54.653Z",
+  "checkedAt": "2026-12-12T11:13:57.512Z",
   "media": {
     "status": "ok",
     "items": [
@@ -25,14 +25,6 @@
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-08T15:25:57.000Z",
-        "isNew": false
-      },
-      {
-        "title": "L'artisanat, un levier essentiel pour renforcer l'attractivité touristique de l'Algérie - وكالة الأنباء الجزائرية",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONHdnVXBWNUZ5ZDVEaHpEVjlXR3U2V3dTSXdPUXA4S1JybW5UbTlNRE05UjROeGFGWUNxMkhCTG8wNEhtSG44SWdlcF9lRk10bGMwR194X05mckd1ODUxelNqU2ZRUzNkRU5BN1JBYk85TE8wcTE4aHBqa2o3ckdJWjhYc1dYZ05EQ0FrYUVRY0FGVEtEdlVrcXN2bUs2TTlUcGpOQUtoRFVhNEtqdlRRdWdreTIxX2h0V2ZFNzNuWWJ3eTZYdVBvRHExd2hUbVl5VzZCbmR5UDliaFZOVzUw?oc=5",
-        "source": "وكالة الأنباء الجزائرية",
-        "publisherUrl": "https://www.aps.dz/",
-        "date": "2026-12-06T17:47:00.000Z",
         "isNew": false
       },
       {
@@ -65,6 +57,14 @@
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-11-21T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Tunisie : les critiques se multiplient à l’égard des touristes algériens - TSA - Tout Sur l'Algérie",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQck9BZVcyT2NFV0ZVTk9FNDg3ZWZqa0NkTUJ5bVlwWU96U2g3R3RRODNaa2tjSjJjY3hZTHExY1ZmYlFPWXBzbG1nbTBMUUhvampOS1BMRHhLdlZXcDJtVncxT2xkODI5LUpHeGRySE9qY3ZiVVNCcXhNSVNCRGNkcnVLM3JJMzFNWnFVai1KUVlLN3I5OHBsOE9tWjBwN0k?oc=5",
+        "source": "TSA - Tout Sur l'Algérie",
+        "publisherUrl": "https://www.tsa-algerie.com/",
+        "date": "2026-11-18T08:00:00.000Z",
         "isNew": true
       }
     ]
