@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T11:13:30.477Z",
+  "checkedAt": "2026-12-13T02:59:53.773Z",
   "sources": [
     {
       "name": "Ziguade Travel",
@@ -13,21 +13,21 @@
       "url": "https://www.algerie-tours.com/nos-circuits/",
       "kind": "Circuits",
       "group": "agences",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "name": "Algérie Tours · Oran et Alger",
       "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
       "kind": "Circuit",
       "group": "agences",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "name": "Algérie Tours · Aurès et oasis",
       "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
       "kind": "Circuit",
       "group": "agences",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "name": "Essendilène Voyages",
@@ -76,7 +76,7 @@
       "url": "https://www.terdav.com/ps-algerie/tp-circuit-accompagne",
       "kind": "Agence concurrente",
       "group": "concurrence",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "name": "APS · Innovation touristique",
@@ -104,6 +104,26 @@
     {
       "name": "APS · Innovation touristique",
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
+      "at": "2026-12-13T02:59:53.773Z"
+    },
+    {
+      "name": "Terres d’Aventure · Algérie",
+      "url": "https://www.terdav.com/ps-algerie/tp-circuit-accompagne",
+      "at": "2026-12-13T02:59:53.773Z"
+    },
+    {
+      "name": "Nomade Aventure · Algérie",
+      "url": "https://www.nomade-aventure.com/voyage-algerie",
+      "at": "2026-12-13T02:59:53.773Z"
+    },
+    {
+      "name": "TourRadar · Algérie",
+      "url": "https://www.tourradar.com/d/algeria",
+      "at": "2026-12-13T02:59:53.773Z"
+    },
+    {
+      "name": "APS · Innovation touristique",
+      "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
       "at": "2026-12-12T11:13:30.477Z"
     },
     {
@@ -229,26 +249,6 @@
     {
       "name": "Terres d’Aventure · Algérie",
       "url": "https://www.terdav.com/ps-algerie/tp-circuit-accompagne",
-      "at": "2026-12-09T05:54:25.230Z"
-    },
-    {
-      "name": "TourRadar · Algérie",
-      "url": "https://www.tourradar.com/d/algeria",
-      "at": "2026-12-09T05:54:25.230Z"
-    },
-    {
-      "name": "Algérie Tours · Aurès et oasis",
-      "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
-      "at": "2026-12-09T05:54:25.230Z"
-    },
-    {
-      "name": "Algérie Tours · Oran et Alger",
-      "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
-      "at": "2026-12-09T05:54:25.230Z"
-    },
-    {
-      "name": "Algérie Tours",
-      "url": "https://www.algerie-tours.com/nos-circuits/",
       "at": "2026-12-09T05:54:25.230Z"
     }
   ]
