@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T17:57:56.719Z",
+  "checkedAt": "2026-12-14T08:01:03.952Z",
   "media": {
     "status": "ok",
     "items": [
@@ -36,6 +36,14 @@
         "isNew": false
       },
       {
+        "title": "L’Algérie participera au salon du tourisme de Madrid 2027 - Voyagerdz",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3cHRIcTg5S2RSRlBLQmU4VE5lX3ZIWlZ4cUl6OF83ZXVHODM3eDVhMVBEemRQY1NIVTVfTUQwMnN2OEQxcDVaT1gzdkRPdHh4T1RYbkgxOXZQWWxBTWdzSHhaZXRkZk0zOUN3cWg4NWo?oc=5",
+        "source": "Voyagerdz",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-02T07:42:27.000Z",
+        "isNew": true
+      },
+      {
         "title": "Tourisme de croisière en Algérie : 5 sites incontournables à Alger et Tipaza - TSA - Tout Sur l'Algérie",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1NESVVVVi0yQWhGbUE3M01BUkQyX1NtLXlrZ0VzQ0VUYWFwam52b2dobmJBMThuUXVwdEY1SlRRU0VfbXV1NHE2SFlFTEIwRXVucHg1SkFaVVhiVzN1cEU4UC1fODlGc3ZHNXFUODhnZkFEamttRGk0alpVbUFoeGhkbEV5cjJaQllBeUpzZThCVW1saGRLNHRpTEFISzJrNnlzNHh3?oc=5",
         "source": "TSA - Tout Sur l'Algérie",
@@ -58,14 +66,6 @@
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-11-21T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Tunisie : les critiques se multiplient à l’égard des touristes algériens - TSA - Tout Sur l'Algérie",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQck9BZVcyT2NFV0ZVTk9FNDg3ZWZqa0NkTUJ5bVlwWU96U2g3R3RRODNaa2tjSjJjY3hZTHExY1ZmYlFPWXBzbG1nbTBMUUhvampOS1BMRHhLdlZXcDJtVncxT2xkODI5LUpHeGRySE9qY3ZiVVNCcXhNSVNCRGNkcnVLM3JJMzFNWnFVai1KUVlLN3I5OHBsOE9tWjBwN0k?oc=5",
-        "source": "TSA - Tout Sur l'Algérie",
-        "publisherUrl": "https://www.tsa-algerie.com/",
-        "date": "2026-11-18T08:00:00.000Z",
-        "isNew": true
       }
     ]
   },
@@ -77,7 +77,7 @@
         "url": "https://mastodon.org.uk/@ukdamo/117778423429475106",
         "source": "damian entwistle",
         "date": "2026-12-13T10:01:59.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Sahara occidental, le conflit sans fin https://www. monde-diplomatique.fr/2026/12/ BAQUE/70284",
@@ -102,7 +102,7 @@
           "source": "Diasporas",
           "publisherUrl": "https://diasporas.tsa-algerie.com/",
           "date": "2026-12-06T12:39:22.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
@@ -137,12 +137,12 @@
           "isNew": false
         },
         {
-          "title": "Air Algérie : 11 destinations internationales à prix réduits, dont Marseille et Lyon - Diasporas",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZnhjc0ctQTdlaHNGME5pS2hXbUZmZnJqZnByRXZFTmR2LWh1UU1KNUJyNXFzamRyQmVBSk9XSV9VS1ZHUmZpUnJBRk9VMDI1WGpWTVFaV1g2TzB3cENqZ0xLc2hJaVJQRDFKNDJRR0taNDRqNjFlenkwUExqOVN5T3k0TEVWZVE4WFl4bmF2UVlHTEtyYUEtQjdOSG4tVXowX2MwaERQS2N4MzZ4dFE?oc=5",
-          "source": "Diasporas",
-          "publisherUrl": "https://diasporas.tsa-algerie.com/",
-          "date": "2026-10-31T07:00:00.000Z",
-          "isNew": false
+          "title": "Air Algérie relance une ligne internationale, avec une promotion - Visas & Voyages Algérie",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmtWRnQyeVpHbE1vdVRURTVSUXFQamw0aktSNEd3dXRURlMzX0pXNU5WajNXNzJkQlhoWHRIM3phaUNoWlNuY1JDYU02R043Sk1tX2tTcU5OQTdSakxEYmhRWDlHZExsZkl2RHdyazBNcEhuMTVEVzFuX3FvREhibjA4NGh3Q193NDYwTTl1enktSnd5TVRRQg?oc=5",
+          "source": "Visas & Voyages Algérie",
+          "publisherUrl": "https://www.visa-algerie.com/",
+          "date": "2026-11-11T08:00:00.000Z",
+          "isNew": true
         }
       ]
     },
