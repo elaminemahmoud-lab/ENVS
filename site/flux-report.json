@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T05:19:02.871Z",
+  "checkedAt": "2026-12-16T01:20:52.258Z",
   "media": {
     "status": "ok",
     "items": [
@@ -57,14 +57,14 @@
         "source": "Algerie Eco",
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-10-26T07:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
-        "title": "Concours national de la meilleure innovation touristique intelligente: 11 projets primés | Algérie Presse Service - وكالة الأنباء الجزائرية",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQTBrb3UwWUFwYnpmZVl2REVhWGo3cHprLXZwbjlISjhULWQ5ZU5tUDlLU2poa0RycEhXV3VzeGdFS2drVGgxTnRGbUIxa3NUclJIMk5WcHdaQ0N3T1NocFUzYnAwd0NUeWtwSzIxdlYtWE1TRF9fYjM5NnBUcE5aVWtjMWxqWWlZM2FzbnpKa0EzUzhjbXBHMWUwSDZNT0tpZjRqOUxmUGJqanlHeHdaMGpaalpjNmhaMTl1S3M5cXdtYmo4dGJBckZpVjhjNmRRamRiclNScXl5dm52ODVHRHZiRDRPUQ?oc=5",
-        "source": "وكالة الأنباء الجزائرية",
-        "publisherUrl": "https://www.aps.dz/",
-        "date": "2026-10-16T07:00:00.000Z",
+        "title": "Tourisme en Afrique : l’Algérie parmi les 10 pays les plus visités en 2025 - Voyagerdz",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGs2REROTENLWGw2cS1NM0llZU9maHZOY3pvbDhTMllXU28wczF5TDZ4SXdyMUZ5UlFKM2FiOTlQUHhDY2xsMFlRRHlFXzQxN0FWeEJPcmlLbTI1djY1Wm94VnpzUWh6aUQ4bTVFYkhwZUFrTlV0MnpsUFItdjdIb1NKWW8yajZqdUI4R0hfWnNsS3phYzVocUlB?oc=5",
+        "source": "Voyagerdz",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-10-12T07:00:00.000Z",
         "isNew": true
       }
     ]
@@ -73,18 +73,25 @@
     "status": "ok",
     "items": [
       {
+        "title": "MENA Highlights - 15 Dec. ‘26 - Zuhur News #380 on: # Iran # Yemen # Israel # WesternSahara # SouthAfrica # Morocco # Tunisia # Hezbollah # Lebanon # Libya # Ukraine # Sudan # Egypt # RSF # Ethiopia # Gaza Please subscribe - keeps me motiva",
+        "url": "https://sfba.social/@Sherifazuhur/117789879496184842",
+        "source": "Sherifa Zuhur",
+        "date": "2026-12-15T10:35:24.000Z",
+        "isNew": true
+      },
+      {
         "title": "Un camion volé, deux routiers dans le Sahara : Route Algéricaine sort en salles le 16 décembre. ➡️ https://www. actu-alt-plus.com/r/48073/epsi lon # CultureTendances # Algérie # Cinéma # Culture",
         "url": "https://epsilon.social/@ActuAltPlus/117784744221030360",
         "source": "Actu Alt Plus",
         "date": "2026-12-14T12:49:26.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Un camion volé, deux routiers dans le Sahara : Route Algéricaine sort en salles le 16 décembre. ➡️ https://www. actu-alt-plus.com/r/48073/ms # CultureTendances # Algérie # Cinéma # Culture",
         "url": "https://mastodon.social/@actualtplus/117784743970293267",
         "source": "Actu Alt Plus",
         "date": "2026-12-14T12:49:23.023Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Today's poem: Epigram 991 - by Julia Balbilla https://www. tumblr.com/ukdamo/835878421384 101888/epigram-991?source=share # JuliaBalbilla # poet # Memnon # Hadrian # Sabina # Egypt # visit # tourism # heritage # pride",
@@ -104,19 +111,19 @@
   },
   "topics": {
     "technologie": {
-      "status": "error",
+      "status": "ok",
       "items": []
     },
     "commerciale": {
       "status": "ok",
       "items": [
         {
-          "title": "Vols vers l'Algérie : les prix des billets s'envolent en décembre - Diasporas",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTNIa2xFWk5tLTJoeGpockdmR3RXYkhqSXdIYW16dWF1aVpQektYMkg4MUUtSkxMQllrby1ZUVNRTG5IVnhJQzVfSHFnOHdHY0xrbjUtSG9HVEEzZXRURG1Hbi0tTm5XLWhmS0JmYWlmTmZ2VEd5SDl5eUVQbDBCemlBWmpfZWRXRXQtTm13NDdZWXRRVEliek9TRjRqSHJLVHFSejEyWVpSUW8?oc=5",
-          "source": "Diasporas",
-          "publisherUrl": "https://diasporas.tsa-algerie.com/",
-          "date": "2026-12-06T12:39:22.000Z",
-          "isNew": false
+          "title": "Ramadan 2027 : Air Algérie casse les prix pour la diaspora - Visas & Voyages Algérie",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObTlvZWI4Mm41RjdGeU03elBmbGZfZ2RZU1h4dEFoQ0NZUVM1QW80VGtOZzJ5TnQySS11MDVOYTZxWjNXVGRSbjVzUzVDb2NXWDBRRnpZMm4yYXZZZmxtYU5tMlFrQTdyMG9WeW5uaTl0ZlhnRG10MnNUVHQ2NGZlM2FwWEpKYnJic2ZPMHB5cw?oc=5",
+          "source": "Visas & Voyages Algérie",
+          "publisherUrl": "https://www.visa-algerie.com/",
+          "date": "2026-11-30T14:47:45.000Z",
+          "isNew": true
         },
         {
           "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
@@ -151,12 +158,12 @@
           "isNew": false
         },
         {
-          "title": "Air Algérie relance une ligne internationale, avec une promotion - Visas & Voyages Algérie",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmtWRnQyeVpHbE1vdVRURTVSUXFQamw0aktSNEd3dXRURlMzX0pXNU5WajNXNzJkQlhoWHRIM3phaUNoWlNuY1JDYU02R043Sk1tX2tTcU5OQTdSakxEYmhRWDlHZExsZkl2RHdyazBNcEhuMTVEVzFuX3FvREhibjA4NGh3Q193NDYwTTl1enktSnd5TVRRQg?oc=5",
-          "source": "Visas & Voyages Algérie",
-          "publisherUrl": "https://www.visa-algerie.com/",
-          "date": "2026-11-11T08:00:00.000Z",
-          "isNew": false
+          "title": "Air Algérie lance une nouvelle promotion : Istanbul, Marseille, Genève… 11 destinations à prix réduits - Algerie360",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc05MczA0RmxnMDBsWGhBSEZwUUVrY1JxU1dhdUhRYmhsazkxcEhaeTc1Z3lCalJwb28tWVNOTFFISlM2dnVWdGcxc2RYb2NEWUlHbU1qRVVDWHdacFNuNlJjTFMwbUtyVS1ORTBNODhPSDdFdWFmWW04V0RkNGZlaUM3WHc?oc=5",
+          "source": "Algerie360",
+          "publisherUrl": "https://www.algerie360.com/",
+          "date": "2026-11-09T08:00:00.000Z",
+          "isNew": true
         }
       ]
     },
