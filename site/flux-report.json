@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T16:40:55.553Z",
+  "checkedAt": "2026-12-17T21:18:39.913Z",
   "media": {
     "status": "ok",
     "items": [
@@ -9,7 +9,7 @@
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-16T18:49:32.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Air Algérie : Mascate et Séoul, deux nouvelles possibilités de voyage via Doha - Algerie Eco",
@@ -60,12 +60,12 @@
         "isNew": false
       },
       {
-        "title": "Vol, accueil, propreté… Ce spécialiste raconte sa déception après un séjour dans le Sahara algérien - Visas & Voyages Algérie",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUWZpNFdUblkyZURwc1ZlUW5ZU19vMDVuYTFtVzRCWFluWTZGRlBIRDNRUURRRTNlNlJCcElEUjBEQ3VUSmgyNXYwZXVKNGNDVW9yX05kaUg0MlFaaTRBeHY2b2lEMTdJdTAtSmJ1UU0yNlJnNERrQzNjMUF4ZWtzMmoySXhnNFJlemljQ1RXQkkxQU9oS2UzREYtSTJ4ZThqaXZOOWZzcHpMUmFQcGdsSWF1S3NOUFBrMy1yTV80UHVSYkJa?oc=5",
-        "source": "Visas & Voyages Algérie",
-        "publisherUrl": "https://www.visa-algerie.com/",
-        "date": "2026-11-19T08:00:00.000Z",
-        "isNew": false
+        "title": "Tunisie : les critiques se multiplient à l’égard des touristes algériens - TSA - Tout Sur l'Algérie",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQck9BZVcyT2NFV0ZVTk9FNDg3ZWZqa0NkTUJ5bVlwWU96U2g3R3RRODNaa2tjSjJjY3hZTHExY1ZmYlFPWXBzbG1nbTBMUUhvampOS1BMRHhLdlZXcDJtVncxT2xkODI5LUpHeGRySE9qY3ZiVVNCcXhNSVNCRGNkcnVLM3JJMzFNWnFVai1KUVlLN3I5OHBsOE9tWjBwN0k?oc=5",
+        "source": "TSA - Tout Sur l'Algérie",
+        "publisherUrl": "https://www.tsa-algerie.com/",
+        "date": "2026-11-18T08:00:00.000Z",
+        "isNew": true
       }
     ]
   },
@@ -116,7 +116,7 @@
           "source": "Diasporas",
           "publisherUrl": "https://diasporas.tsa-algerie.com/",
           "date": "2026-12-17T13:34:28.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Promotion Ramadan 2027 : Air Algérie propose des billets Montréal-Alger dès 790 $ - Voyagerdz",
@@ -124,7 +124,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-02T19:17:11.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie casse les prix pour Ramadan 2027 - Diasporas",
