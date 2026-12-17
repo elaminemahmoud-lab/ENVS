@@ -1,8 +1,16 @@
 {
-  "checkedAt": "2026-12-17T10:01:05.923Z",
+  "checkedAt": "2026-12-17T16:40:55.553Z",
   "media": {
-    "status": "error",
+    "status": "ok",
     "items": [
+      {
+        "title": "Voyage : l’Algérie dans la sélection 2027 de The Independent - Diasporas",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzZaSVBkOXZDY2JkYjZ5SUtZMGhmMFR4eFRNUENaam10dmMwVi1TZWt0Z2N5Q3NjMGlKd1ZlVGM1VmduZTU2U3NZZE9naTNYSTBYNnBrX25FV0FnZDVQUFdhVTh3Mk1YYjNtUTZWZm4zUDMtcGQyR1pNMWRONmhzWFF1eFZaT09WajY4NU43QUl2aGN1SkxleEtzXzdmcUQ3QjdyeFlHRE1iUmNfRk54MUN5M1ZfTEFF?oc=5",
+        "source": "Diasporas",
+        "publisherUrl": "https://diasporas.tsa-algerie.com/",
+        "date": "2026-12-16T18:49:32.000Z",
+        "isNew": true
+      },
       {
         "title": "Air Algérie : Mascate et Séoul, deux nouvelles possibilités de voyage via Doha - Algerie Eco",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOGc1dGZvdTExUkRZWTdDX250RnFmdWU2dnE0MzRMMm01OW5zeHZHa0tmRWkweldScGlsZjFnSEVtdlM0ZUNzSHQwNWR5UXZVQVpsUW5vb2xhSmFTTTQtcFZDZ2gwVjBILUUyRmRtM1JkeUdaQk9xZnZCdmVJS1gzcXpVcDh6RDd4X3BnbE5vQTdzMUR0WDBXUDhEY0dPMzFSWmQtU2p6eTZfcXJUQWhDZQ?oc=5",
@@ -58,14 +66,6 @@
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-11-19T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Tunisie : les critiques se multiplient à l’égard des touristes algériens - TSA - Tout Sur l'Algérie",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQck9BZVcyT2NFV0ZVTk9FNDg3ZWZqa0NkTUJ5bVlwWU96U2g3R3RRODNaa2tjSjJjY3hZTHExY1ZmYlFPWXBzbG1nbTBMUUhvampOS1BMRHhLdlZXcDJtVncxT2xkODI5LUpHeGRySE9qY3ZiVVNCcXhNSVNCRGNkcnVLM3JJMzFNWnFVai1KUVlLN3I5OHBsOE9tWjBwN0k?oc=5",
-        "source": "TSA - Tout Sur l'Algérie",
-        "publisherUrl": "https://www.tsa-algerie.com/",
-        "date": "2026-11-18T08:00:00.000Z",
-        "isNew": true
       }
     ]
   },
@@ -104,12 +104,28 @@
   },
   "topics": {
     "technologie": {
-      "status": "error",
+      "status": "ok",
       "items": []
     },
     "commerciale": {
-      "status": "error",
+      "status": "ok",
       "items": [
+        {
+          "title": "Air Algérie lance une promotion France – Algérie avec des billets à partir de 89 € - Diasporas",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFFINWdXWlJsX2tNeHZFZlhsNmVncnUyYWJMOVM5REtOYkUwdUlkNE1DSmJweFNHOW9EOEtQMzhMOFVhWmFjdFJfT2pXRkJUYW9RT1NKeEp4X2VMbjZxMFYtUExoeDA5eHU1NTVCOFpiYjkzUFdYVmlrZFlSeFpoSUtnRUd6Yk1YTVZJSEpFLVk4MUM1MWZQQzAydWJVeTFvYTJXWFl1ZUJxUQ?oc=5",
+          "source": "Diasporas",
+          "publisherUrl": "https://diasporas.tsa-algerie.com/",
+          "date": "2026-12-17T13:34:28.000Z",
+          "isNew": true
+        },
+        {
+          "title": "Promotion Ramadan 2027 : Air Algérie propose des billets Montréal-Alger dès 790 $ - Voyagerdz",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nMm8zdWp3Y1dlZTFtVEp0a3ZKVVl5cEdocV9BdWp2YVRsWEItUEFSSzFTV1JOVU9rdDRzX3NNb21LZ3NZamJienRodUFMNnY5cXJuVUNuRk04R2Z6YjVNdVA4NVdTUnQwWUQzOU9IWFh3RW83ZlV5Rl9QZEk?oc=5",
+          "source": "Voyagerdz",
+          "publisherUrl": "https://voyagerdz.com/",
+          "date": "2026-12-02T19:17:11.000Z",
+          "isNew": true
+        },
         {
           "title": "Air Algérie casse les prix pour Ramadan 2027 - Diasporas",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGtHMHpRckpDZXpMNEZhT29DR1dIc05NLWxScjFTc25yOFRXRHhBdXhQWWQ2STd5aE1hMGI3YjE1b2JUdFN1YlF2eEtENEtnX2xNR2R4UlI4R291TXNmUzBHRDhPbUVBWmtfX2dQbEJtZ2hhNUwxQ0I5azA5OEtzWXVab2JxNjNvaTkyRzR1SjR0OEdCRUstQll6TERnbDQ?oc=5",
@@ -141,27 +157,11 @@
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-11-26T08:00:00.000Z",
           "isNew": false
-        },
-        {
-          "title": "Béjaia : l’hôtel Saldae lance une promotion automnale avec 20 % de réduction - Voyagerdz",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzaEhtdFlaLXRrclJjVmtldGJoeFhZaGU2dzdSQWFDcW5YYkZ2SjBGR3RtMmFfUVNBTGJ2NHhxOUE4Z0xsOUUzQnhkb01hN1gzY3FuSFM2Z0g5YnRqT0JUVWdtSjJKYXNHeDl6dlhaVzgzbDctQ0hkLTZR?oc=5",
-          "source": "Voyagerdz",
-          "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-11-16T08:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Air Algérie lance une nouvelle promotion : Istanbul, Marseille, Genève… 11 destinations à prix réduits - Algerie360",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc05MczA0RmxnMDBsWGhBSEZwUUVrY1JxU1dhdUhRYmhsazkxcEhaeTc1Z3lCalJwb28tWVNOTFFISlM2dnVWdGcxc2RYb2NEWUlHbU1qRVVDWHdacFNuNlJjTFMwbUtyVS1ORTBNODhPSDdFdWFmWW04V0RkNGZlaUM3WHc?oc=5",
-          "source": "Algerie360",
-          "publisherUrl": "https://www.algerie360.com/",
-          "date": "2026-11-09T08:00:00.000Z",
-          "isNew": false
         }
       ]
     },
     "societale": {
-      "status": "error",
+      "status": "ok",
       "items": [
         {
           "title": "Algérie. Une agence de voyages promettait des visas : 64 victimes et 11 milliards de préjudice - Visas & Voyages Algérie",
