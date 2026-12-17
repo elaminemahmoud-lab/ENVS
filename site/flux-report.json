@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-17T02:31:08.406Z",
+  "checkedAt": "2026-12-17T10:01:05.923Z",
   "media": {
-    "status": "ok",
+    "status": "error",
     "items": [
       {
         "title": "Air Algérie : Mascate et Séoul, deux nouvelles possibilités de voyage via Doha - Algerie Eco",
@@ -104,11 +104,11 @@
   },
   "topics": {
     "technologie": {
-      "status": "ok",
+      "status": "error",
       "items": []
     },
     "commerciale": {
-      "status": "ok",
+      "status": "error",
       "items": [
         {
           "title": "Air Algérie casse les prix pour Ramadan 2027 - Diasporas",
@@ -161,7 +161,7 @@
       ]
     },
     "societale": {
-      "status": "ok",
+      "status": "error",
       "items": [
         {
           "title": "Algérie. Une agence de voyages promettait des visas : 64 victimes et 11 milliards de préjudice - Visas & Voyages Algérie",
