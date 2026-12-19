@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T08:02:09.090Z",
+  "checkedAt": "2026-12-19T14:17:59.622Z",
   "media": {
     "status": "ok",
     "items": [
@@ -49,7 +49,7 @@
         "source": "Algerie Eco",
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-12-05T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "L’Algérie bondit de 182 % dans les réservations d’un célèbre voyagiste britannique - Diasporas",
@@ -57,7 +57,7 @@
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-03T18:57:37.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme de croisière en Algérie : 5 sites incontournables à Alger et Tipaza - TSA - Tout Sur l'Algérie",
@@ -162,14 +162,6 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-10-24T07:00:00.000Z",
-          "isNew": true
-        },
-        {
-          "title": "Algérie. Une agence de voyages promettait des visas : 64 victimes et 11 milliards de préjudice - Visas & Voyages Algérie",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVFPcmRnbWFCd3pXeG1GalNDWE02UGw0NGNLWTFkbnZjMFQ4UndHU2JyREJkWUpNa28zYllETV93eHVLZE5xMzNTQU1CRGtWVVVESUFXZl9oWmxvWFdZTU01c3lROHFnZ0ExRFZvT18wZmVsX1RuR2tzVVJ1OU1DQ04zOHRzck5ZNk9wQU1yOHlJWjhEZ1NIeW9Ja1A4Vi1Lc2lfMHVvQ3dSWmU2clVyTnVDUWlLbUR5SXliT3R3?oc=5",
-          "source": "Visas & Voyages Algérie",
-          "publisherUrl": "https://www.visa-algerie.com/",
-          "date": "2026-10-20T07:00:00.000Z",
           "isNew": false
         },
         {
