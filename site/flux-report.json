@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T18:32:45.835Z",
+  "checkedAt": "2026-12-19T22:16:35.807Z",
   "media": {
     "status": "ok",
     "items": [
@@ -25,7 +25,7 @@
         "source": "الإذاعة الجزائرية |",
         "publisherUrl": "https://news.radioalgerie.dz/",
         "date": "2026-12-16T08:41:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Air Algérie : Mascate et Séoul, deux nouvelles possibilités de voyage via Doha - Algerie Eco",
@@ -52,20 +52,20 @@
         "isNew": false
       },
       {
-        "title": "Tourisme : L'Algérie parmi les 14 meilleures destinations mondiales à visiter en 2027, selon le magazine américain \"AFAR\" - Algerie Eco",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZldQNlhDVWZGN3N5ZEl0S085dXZwVjh6RW1NcUNnN1ZMU1cydjVBZmFvQjlWX0VMbHdQNFVaYXVlSVg2c3FrWE0wZXQzNmFfeHdkay00Z0lva0czOVhzUzF1cGtKOWZiT2RDdC1CSFNUbjMzOURjUUVtVGM0ZU9INWxySXZnYXlzbTBacmxUTm1TVEthVFZXajZMWVJwT2xmWnh1ZEpnNDRQQU5ua0xfbVJHLXp0WGVHSENUUVAwUUt6SEVkRnVqd1FYOW9LMEJhMXc0MjNibWZiVnNzamhzWFFTYTAzdw?oc=5",
-        "source": "Algerie Eco",
-        "publisherUrl": "https://algerie-eco.com/",
-        "date": "2026-12-05T08:00:00.000Z",
-        "isNew": false
-      },
-      {
         "title": "L’Algérie bondit de 182 % dans les réservations d’un célèbre voyagiste britannique - Diasporas",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHVRdkR0eWFNLXk2S2F4UWZ0LTJKWE93Ym1Oc1lNaVhPWnNfX1IwNHRVYTJYZW1oMy0yR24zcDlxWUhNSFIyMjdIeXBwUkEyUFRzaWotTy00YVllamtzaF9SMENnYm1oVVN6MXQyb1FYa3FMSkdVVUNUcktYNHlBRklBQ1dLb1JZRl80dDVFU2w4ZUVxSEx0M21uTUVQVlFQeTJNX2FDcGY5VnZ1Q1Jicnd4Zw?oc=5",
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-03T18:57:37.000Z",
         "isNew": false
+      },
+      {
+        "title": "Tourisme de croisière en Algérie : 5 sites incontournables à Alger et Tipaza - TSA - Tout Sur l'Algérie",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1NESVVVVi0yQWhGbUE3M01BUkQyX1NtLXlrZ0VzQ0VUYWFwam52b2dobmJBMThuUXVwdEY1SlRRU0VfbXV1NHE2SFlFTEIwRXVucHg1SkFaVVhiVzN1cEU4UC1fODlGc3ZHNXFUODhnZkFEamttRGk0alpVbUFoeGhkbEV5cjJaQllBeUpzZThCVW1saGRLNHRpTEFISzJrNnlzNHh3?oc=5",
+        "source": "TSA - Tout Sur l'Algérie",
+        "publisherUrl": "https://www.tsa-algerie.com/",
+        "date": "2026-11-25T08:00:00.000Z",
+        "isNew": true
       }
     ]
   },
