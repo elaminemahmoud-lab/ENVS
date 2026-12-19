@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T14:17:59.622Z",
+  "checkedAt": "2026-12-19T18:32:45.835Z",
   "media": {
     "status": "ok",
     "items": [
@@ -18,6 +18,14 @@
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-16T18:49:32.000Z",
         "isNew": false
+      },
+      {
+        "title": "Tourisme: l'Algérie en 2e position parmi les six destinations incontournables pour 2027 - الإذاعة الجزائرية |",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pZUcwb18wZnpnTTgyNG1ESm1rcm5rUE01SXJYNkdwSFFqdUl0NzdwdFpxaFllaWtBV0N3MDc5UldOTEh2Ukc3MEpSamlvRmdpV2JzdnpB?oc=5",
+        "source": "الإذاعة الجزائرية |",
+        "publisherUrl": "https://news.radioalgerie.dz/",
+        "date": "2026-12-16T08:41:00.000Z",
+        "isNew": true
       },
       {
         "title": "Air Algérie : Mascate et Séoul, deux nouvelles possibilités de voyage via Doha - Algerie Eco",
@@ -57,14 +65,6 @@
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-03T18:57:37.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Tourisme de croisière en Algérie : 5 sites incontournables à Alger et Tipaza - TSA - Tout Sur l'Algérie",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1NESVVVVi0yQWhGbUE3M01BUkQyX1NtLXlrZ0VzQ0VUYWFwam52b2dobmJBMThuUXVwdEY1SlRRU0VfbXV1NHE2SFlFTEIwRXVucHg1SkFaVVhiVzN1cEU4UC1fODlGc3ZHNXFUODhnZkFEamttRGk0alpVbUFoeGhkbEV5cjJaQllBeUpzZThCVW1saGRLNHRpTEFISzJrNnlzNHh3?oc=5",
-        "source": "TSA - Tout Sur l'Algérie",
-        "publisherUrl": "https://www.tsa-algerie.com/",
-        "date": "2026-11-25T08:00:00.000Z",
         "isNew": false
       }
     ]
