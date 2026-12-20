@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T18:33:32.547Z",
+  "checkedAt": "2026-12-20T22:31:44.461Z",
   "sources": [
     {
       "name": "Ziguade Travel",
@@ -48,7 +48,8 @@
       "url": "https://kabylie-voyage.com/contact/",
       "kind": "Agence",
       "group": "agences",
-      "status": "unchanged"
+      "status": "error",
+      "error": "HTTP 403"
     },
     {
       "name": "M’Zab Tours",
@@ -84,26 +85,30 @@
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
       "kind": "Innovation",
       "group": "technologie",
-      "status": "changed"
+      "status": "error",
+      "error": "Connexion impossible"
     },
     {
       "name": "France Diplomatie · Entrée en Algérie",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-entree-sejour",
       "kind": "Formalités",
       "group": "societale",
-      "status": "error",
-      "error": "HTTP 403"
+      "status": "unchanged"
     },
     {
       "name": "France Diplomatie · Sécurité",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-securite",
       "kind": "Sécurité",
       "group": "societale",
-      "status": "error",
-      "error": "HTTP 403"
+      "status": "unchanged"
     }
   ],
   "changes": [
+    {
+      "name": "TourRadar · Algérie",
+      "url": "https://www.tourradar.com/d/algeria",
+      "at": "2026-12-20T22:31:44.461Z"
+    },
     {
       "name": "APS · Innovation touristique",
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
@@ -247,11 +252,6 @@
     {
       "name": "France Diplomatie · Entrée en Algérie",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/algerie/conseils-aux-voyageurs-entree-sejour",
-      "at": "2026-12-18T18:59:21.436Z"
-    },
-    {
-      "name": "APS · Innovation touristique",
-      "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
       "at": "2026-12-18T18:59:21.436Z"
     }
   ]

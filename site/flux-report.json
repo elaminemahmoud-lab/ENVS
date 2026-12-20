@@ -1,15 +1,23 @@
 {
-  "checkedAt": "2026-12-20T18:33:55.329Z",
+  "checkedAt": "2026-12-20T22:32:05.021Z",
   "media": {
     "status": "ok",
     "items": [
+      {
+        "title": "Tourisme en Algérie : près de 2,5 millions de touristes étrangers accueillis en dix mois - Voyagerdz",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUG9KNm1IQTA2NmJqeGhsZlJYaXg4eHdGWFZOQ3JUUnpQaXB3cHkzMldUYVQ5RXJxY3RlcG5yb2dXU250ZDJBYVNqUDBzRjhNNmI4eFUzOWNwQzJmcHVBOXhWckZROHJkclVqanFFdlNMN3JJMXc?oc=5",
+        "source": "Voyagerdz",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-20T18:43:42.000Z",
+        "isNew": true
+      },
       {
         "title": "Touristes étrangers, hôtels, visas à l’arrivée : les chiffres qui illustrent l’essor du tourisme en Algérie - Visas & Voyages Algérie",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRXBuTTFPaTNQRnpsQ0tFZWJFQ084bTFxeGJTMlFrM2FONjFDTmp5ZDlCNHEtby1GMThxbnhDNHVfb1hYMnAwc09zNnYxd2dPN0p5WUREYmhDYVNmNWt6eS1VdW9uam1uRWhSeFlOUUxtVDJobGVBQjQ0NFRvcFIyU0huMXBwdGk1Y241dnlVT3N2WEpOUW1ybW9JdU9vaDR0RjZJSXJLY0VnaTdFbk9qSmRuWTJWdndwSlBRcGJYNmtMaTl2YUFvSEFRNA?oc=5",
         "source": "Visas & Voyages Algérie",
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-12-20T14:19:34.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme: pourquoi l’Algérie est classée 2e destinations à découvrir en 2027 - Voyagerdz",
@@ -58,14 +66,6 @@
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-08T15:25:57.000Z",
         "isNew": false
-      },
-      {
-        "title": "Tourisme : l'Algérie recommandée par le média irlandais RTÉ pour 2027 - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXhGZHhMc3lhSFRtSEx6MThNQ1EycE5HN05TNm1CSjVKVWdfcnhMcW9OeVhxdnB6Y2h2cXRRdl85SnFXQ2FhV3J3bEV4M0s2alctZE9DNmZTU1NKSHpJOHJQM2x2c2FqT3g2dVF3T0tLdUtMTnpVRTM0OUdpTDhiMU1acVV5S2tzTjN5eDhac2tRWC1TbGc?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-08T08:00:00.000Z",
-        "isNew": false
       }
     ]
   },
@@ -108,7 +108,7 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFFINWdXWlJsX2tNeHZFZlhsNmVncnUyYWJMOVM5REtOYkUwdUlkNE1DSmJweFNHOW9EOEtQMzhMOFVhWmFjdFJfT2pXRkJUYW9RT1NKeEp4X2VMbjZxMFYtUExoeDA5eHU1NTVCOFpiYjkzUFdYVmlrZFlSeFpoSUtnRUd6Yk1YTVZJSEpFLVk4MUM1MWZQQzAydWJVeTFvYTJXWFl1ZUJxUQ?oc=5",
           "source": "Diasporas",
           "publisherUrl": "https://diasporas.tsa-algerie.com/",
-          "date": "2026-12-17T13:34:28.000Z",
+          "date": "2026-12-17T13:25:05.000Z",
           "isNew": false
         },
         {
