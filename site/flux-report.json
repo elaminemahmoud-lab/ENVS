@@ -1,8 +1,16 @@
 {
-  "checkedAt": "2026-12-21T02:18:10.256Z",
+  "checkedAt": "2026-12-21T09:05:50.328Z",
   "media": {
     "status": "ok",
     "items": [
+      {
+        "title": "Tourisme en Algérie : déjà plus de visiteurs en dix mois que sur toute l’année 2025 - Algerie360",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSa3FjOXNSaHZMLTV1U2tYQzNJaFNwSTVMMXRGS3I0UXdMMk1ydDBQSlFERGtsZFhvOTFDdm1PYnJ5TXpsNkIycm9mREZhRU92NlBMMjJzd183OFJ2ajlHMVdDQVpBODg0RjJPOEFQbkFCaVFlRll4dE91a1c?oc=5",
+        "source": "Algerie360",
+        "publisherUrl": "https://www.algerie360.com/",
+        "date": "2026-12-21T04:40:41.000Z",
+        "isNew": true
+      },
       {
         "title": "Tourisme en Algérie : près de 2,5 millions de touristes étrangers accueillis en dix mois - Voyagerdz",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUG9KNm1IQTA2NmJqeGhsZlJYaXg4eHdGWFZOQ3JUUnpQaXB3cHkzMldUYVQ5RXJxY3RlcG5yb2dXU250ZDJBYVNqUDBzRjhNNmI4eFUzOWNwQzJmcHVBOXhWckZROHJkclVqanFFdlNMN3JJMXc?oc=5",
@@ -58,14 +66,6 @@
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-12-09T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Algeria Tourism Guide (ATG) : la plateforme qui veut faciliter les séjours en Algérie - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGI0THY1a0hyR3BqQ2UwaW1TbzBQa0lTMjdCYXRnbUY2UE0zRngxREFyX21GNkdRYUdkX2RKUGlSc0ZzRnVtVWcySnpheTFMdmEzc1BDeEhDcEc2MjJfdlFVLVlvVXlYVGNDdGItVmhrUFMzQjlIbkNUU2pVRWNseTBHRFp6V0hVNGk4YjVKal84c0NsX3ltcldYT0NUUjc0dGVfQmVRdlVsRTk3VU9xMzBfOHhDLWp6NEFuZ3B4TEVLX0lmbWc?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-08T15:25:57.000Z",
-        "isNew": false
       }
     ]
   },
@@ -120,14 +120,6 @@
           "isNew": false
         },
         {
-          "title": "Promotion Ramadan 2027 : Air Algérie propose des billets Montréal-Alger dès 790 $ - Voyagerdz",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nMm8zdWp3Y1dlZTFtVEp0a3ZKVVl5cEdocV9BdWp2YVRsWEItUEFSSzFTV1JOVU9rdDRzX3NNb21LZ3NZamJienRodUFMNnY5cXJuVUNuRk04R2Z6YjVNdVA4NVdTUnQwWUQzOU9IWFh3RW83ZlV5Rl9QZEk?oc=5",
-          "source": "Voyagerdz",
-          "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-12-02T19:17:11.000Z",
-          "isNew": false
-        },
-        {
           "title": "Air Algérie casse les prix pour Ramadan 2027 - Diasporas",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGtHMHpRckpDZXpMNEZhT29DR1dIc05NLWxScjFTc25yOFRXRHhBdXhQWWQ2STd5aE1hMGI3YjE1b2JUdFN1YlF2eEtENEtnX2xNR2R4UlI4R291TXNmUzBHRDhPbUVBWmtfX2dQbEJtZ2hhNUwxQ0I5azA5OEtzWXVab2JxNjNvaTkyRzR1SjR0OEdCRUstQll6TERnbDQ?oc=5",
           "source": "Diasporas",
@@ -150,6 +142,14 @@
           "publisherUrl": "https://algerie-eco.com/",
           "date": "2026-11-26T08:00:00.000Z",
           "isNew": false
+        },
+        {
+          "title": "Air Algérie casse les prix : jusqu’à 50 % de remise sur les vols internationaux - Algerie360",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2EyOWJkamFkeDk4Nk5XZDZtS0Ewby16cFJXZ19YMUI5Z1lSMmF4OTgxU29pLTFha1FxVkJGTGQxbUpCVlRya19jTUhvV1J0alFsc1lVQzJCZTRUQ2FFeHRmdWtYaWZ0ZUZ0NElkM2pCLTJ6WTF5MTJvX1N2OXo4M001Vi1ndmdCMGVjclZiVlM?oc=5",
+          "source": "Algerie360",
+          "publisherUrl": "https://www.algerie360.com/",
+          "date": "2026-11-26T08:00:00.000Z",
+          "isNew": true
         }
       ]
     },
