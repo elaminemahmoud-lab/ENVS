@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T09:05:50.328Z",
+  "checkedAt": "2026-12-21T19:10:27.941Z",
   "media": {
     "status": "ok",
     "items": [
@@ -9,7 +9,7 @@
         "source": "Algerie360",
         "publisherUrl": "https://www.algerie360.com/",
         "date": "2026-12-21T04:40:41.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme en Algérie : près de 2,5 millions de touristes étrangers accueillis en dix mois - Voyagerdz",
@@ -52,20 +52,20 @@
         "isNew": false
       },
       {
-        "title": "Voyage : l’Algérie dans la sélection 2027 de The Independent - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzZaSVBkOXZDY2JkYjZ5SUtZMGhmMFR4eFRNUENaam10dmMwVi1TZWt0Z2N5Q3NjMGlKd1ZlVGM1VmduZTU2U3NZZE9naTNYSTBYNnBrX25FV0FnZDVQUFdhVTh3Mk1YYjNtUTZWZm4zUDMtcGQyR1pNMWRONmhzWFF1eFZaT09WajY4NU43QUl2aGN1SkxleEtzXzdmcUQ3QjdyeFlHRE1iUmNfRk54MUN5M1ZfTEFF?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-16T18:49:32.000Z",
-        "isNew": false
-      },
-      {
         "title": "Air Algérie : Mascate et Séoul, deux nouvelles possibilités de voyage via Doha - Algerie Eco",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOGc1dGZvdTExUkRZWTdDX250RnFmdWU2dnE0MzRMMm01OW5zeHZHa0tmRWkweldScGlsZjFnSEVtdlM0ZUNzSHQwNWR5UXZVQVpsUW5vb2xhSmFTTTQtcFZDZ2gwVjBILUUyRmRtM1JkeUdaQk9xZnZCdmVJS1gzcXpVcDh6RDd4X3BnbE5vQTdzMUR0WDBXUDhEY0dPMzFSWmQtU2p6eTZfcXJUQWhDZQ?oc=5",
         "source": "Algerie Eco",
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-12-09T08:00:00.000Z",
         "isNew": false
+      },
+      {
+        "title": "Tourisme : l'Algérie recommandée par le média irlandais RTÉ pour 2027 - Diasporas",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXhGZHhMc3lhSFRtSEx6MThNQ1EycE5HN05TNm1CSjVKVWdfcnhMcW9OeVhxdnB6Y2h2cXRRdl85SnFXQ2FhV3J3bEV4M0s2alctZE9DNmZTU1NKSHpJOHJQM2x2c2FqT3g2dVF3T0tLdUtMTnpVRTM0OUdpTDhiMU1acVV5S2tzTjN5eDhac2tRWC1TbGc?oc=5",
+        "source": "Diasporas",
+        "publisherUrl": "https://diasporas.tsa-algerie.com/",
+        "date": "2026-12-08T08:00:00.000Z",
+        "isNew": true
       }
     ]
   },
@@ -149,7 +149,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-11-26T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
