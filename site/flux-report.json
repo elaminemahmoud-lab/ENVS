@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T19:10:27.941Z",
+  "checkedAt": "2026-12-22T01:34:42.722Z",
   "media": {
     "status": "ok",
     "items": [
@@ -25,14 +25,6 @@
         "source": "Visas & Voyages Algérie",
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-12-20T14:19:34.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Tourisme: pourquoi l’Algérie est classée 2e destinations à découvrir en 2027 - Voyagerdz",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jOWVWWkNOSVl2Tmx3SlNsYWVDWU5pNHVUdU9Pd2ZURmNmdDhoaC00bGZqaFRrZWdGOXdQckRuSnlnT3dRMzJlS3hWQlRnU3pTVk9kbUNhQzVqZVNyVzV5b2J6MXFjVEJXWENUWWlNTFctclM4Mk1EU0paLXA?oc=5",
-        "source": "Voyagerdz",
-        "publisherUrl": "https://voyagerdz.com/",
-        "date": "2026-12-20T08:30:00.000Z",
         "isNew": false
       },
       {
@@ -65,6 +57,14 @@
         "source": "Diasporas",
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-08T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Tourisme : L'Algérie parmi les 14 meilleures destinations mondiales à visiter en 2027, selon le magazine américain \"AFAR\" - Algerie Eco",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZldQNlhDVWZGN3N5ZEl0S085dXZwVjh6RW1NcUNnN1ZMU1cydjVBZmFvQjlWX0VMbHdQNFVaYXVlSVg2c3FrWE0wZXQzNmFfeHdkay00Z0lva0czOVhzUzF1cGtKOWZiT2RDdC1CSFNUbjMzOURjUUVtVGM0ZU9INWxySXZnYXlzbTBacmxUTm1TVEthVFZXajZMWVJwT2xmWnh1ZEpnNDRQQU5ua0xfbVJHLXp0WGVHSENUUVAwUUt6SEVkRnVqd1FYOW9LMEJhMXc0MjNibWZiVnNzamhzWFFTYTAzdw?oc=5",
+        "source": "Algerie Eco",
+        "publisherUrl": "https://algerie-eco.com/",
+        "date": "2026-12-05T08:00:00.000Z",
         "isNew": true
       }
     ]
@@ -136,18 +136,18 @@
           "isNew": false
         },
         {
+          "title": "Air Algérie : une promotion spéciale Ramadan 2027 avec 50 % de réduction - Voyagerdz",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpQWk1yb3VaSjBWNl9tQ0h4SGlrTjNRQkZLRTlMM1l6Z1ZETnN4WjN1eGlIRl9fXzZCM0FYWVI1V1hnUnZHUF84RTBhMmFHX0tnbDM0b3pPRDNMNTY1b2tNYm1FTHhPdnFud3YtWllyNUJxYzAzSkhROV9LQWdzcFpkT3hjMjNzY1Q2RmpFX2RER0Z6NlE?oc=5",
+          "source": "Voyagerdz",
+          "publisherUrl": "https://voyagerdz.com/",
+          "date": "2026-11-30T08:00:00.000Z",
+          "isNew": true
+        },
+        {
           "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdUZGFObmRIOWQyYzd0RHdJUjNtaGZvcmZuaTJlMnBBcXBjLU1iN3F1Q2JnUHZxQWo3cEtXM3NTMDByOHhWMm5IT2JnR2hodjdGeVhFZ0NHVDFJckY1WHBhYmZ0bldNRXhrby1RM3NIY0FuUXY3cTM4VkhULXZxOHhpeFBlWHIzTjVlZEt2TUVSTFNmS3hXbXl1QnMyNWhqZ0VZeXpoeW4?oc=5",
           "source": "Algerie Eco",
           "publisherUrl": "https://algerie-eco.com/",
-          "date": "2026-11-26T08:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Air Algérie casse les prix : jusqu’à 50 % de remise sur les vols internationaux - Algerie360",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2EyOWJkamFkeDk4Nk5XZDZtS0Ewby16cFJXZ19YMUI5Z1lSMmF4OTgxU29pLTFha1FxVkJGTGQxbUpCVlRya19jTUhvV1J0alFsc1lVQzJCZTRUQ2FFeHRmdWtYaWZ0ZUZ0NElkM2pCLTJ6WTF5MTJvX1N2OXo4M001Vi1ndmdCMGVjclZiVlM?oc=5",
-          "source": "Algerie360",
-          "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-11-26T08:00:00.000Z",
           "isNew": false
         }
