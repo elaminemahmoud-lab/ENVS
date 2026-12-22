@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T09:06:30.159Z",
+  "checkedAt": "2026-12-22T16:55:44.801Z",
   "sources": [
     {
       "name": "Ziguade Travel",
@@ -13,21 +13,21 @@
       "url": "https://www.algerie-tours.com/nos-circuits/",
       "kind": "Circuits",
       "group": "agences",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "name": "Algérie Tours · Oran et Alger",
       "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
       "kind": "Circuit",
       "group": "agences",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "name": "Algérie Tours · Aurès et oasis",
       "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
       "kind": "Circuit",
       "group": "agences",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "name": "Essendilène Voyages",
@@ -49,16 +49,14 @@
       "url": "https://kabylie-voyage.com/contact/",
       "kind": "Agence",
       "group": "agences",
-      "status": "error",
-      "error": "HTTP 403"
+      "status": "unchanged"
     },
     {
       "name": "M’Zab Tours",
       "url": "https://mzabtours.net/",
       "kind": "Agence",
       "group": "agences",
-      "status": "error",
-      "error": "Connexion impossible"
+      "status": "unchanged"
     },
     {
       "name": "TourRadar · Algérie",
@@ -86,7 +84,7 @@
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
       "kind": "Innovation",
       "group": "technologie",
-      "status": "unchanged"
+      "status": "changed"
     },
     {
       "name": "France Diplomatie · Entrée en Algérie",
@@ -104,6 +102,36 @@
     }
   ],
   "changes": [
+    {
+      "name": "APS · Innovation touristique",
+      "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
+      "at": "2026-12-22T16:55:44.801Z"
+    },
+    {
+      "name": "Nomade Aventure · Algérie",
+      "url": "https://www.nomade-aventure.com/voyage-algerie",
+      "at": "2026-12-22T16:55:44.801Z"
+    },
+    {
+      "name": "TourRadar · Algérie",
+      "url": "https://www.tourradar.com/d/algeria",
+      "at": "2026-12-22T16:55:44.801Z"
+    },
+    {
+      "name": "Algérie Tours · Aurès et oasis",
+      "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
+      "at": "2026-12-22T16:55:44.801Z"
+    },
+    {
+      "name": "Algérie Tours · Oran et Alger",
+      "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
+      "at": "2026-12-22T16:55:44.801Z"
+    },
+    {
+      "name": "Algérie Tours",
+      "url": "https://www.algerie-tours.com/nos-circuits/",
+      "at": "2026-12-22T16:55:44.801Z"
+    },
     {
       "name": "Nomade Aventure · Algérie",
       "url": "https://www.nomade-aventure.com/voyage-algerie",
@@ -223,36 +251,6 @@
       "name": "TourRadar · Algérie",
       "url": "https://www.tourradar.com/d/algeria",
       "at": "2026-12-20T18:33:32.547Z"
-    },
-    {
-      "name": "TourRadar · Algérie",
-      "url": "https://www.tourradar.com/d/algeria",
-      "at": "2026-12-20T13:29:53.369Z"
-    },
-    {
-      "name": "Algérie Tours · Aurès et oasis",
-      "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
-      "at": "2026-12-20T13:29:53.369Z"
-    },
-    {
-      "name": "Algérie Tours · Oran et Alger",
-      "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
-      "at": "2026-12-20T13:29:53.369Z"
-    },
-    {
-      "name": "Algérie Tours",
-      "url": "https://www.algerie-tours.com/nos-circuits/",
-      "at": "2026-12-20T13:29:53.369Z"
-    },
-    {
-      "name": "TourRadar · Algérie",
-      "url": "https://www.tourradar.com/d/algeria",
-      "at": "2026-12-20T06:33:04.292Z"
-    },
-    {
-      "name": "APS · Innovation touristique",
-      "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
-      "at": "2026-12-20T01:04:12.170Z"
     }
   ]
 }
