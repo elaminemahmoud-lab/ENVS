@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T17:27:30.528Z",
+  "checkedAt": "2026-12-23T23:11:14.355Z",
   "media": {
     "status": "ok",
     "items": [
@@ -10,6 +10,14 @@
         "publisherUrl": "https://www.algerie360.com/",
         "date": "2026-12-22T09:19:03.000Z",
         "isNew": false
+      },
+      {
+        "title": "Voyage en Algérie sans passeport ni visa : l’appel d’un député de la diaspora à Tebboune - Visas & Voyages Algérie",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazQyeWpOLXJyaVlBamE2VGpqeFI2WENDcHUxcWR3YktEUjFscHozQ0x3cHlfSGJLMFBpYmtrM1hFX3p0VS15b1JaaXNmbGJLU3FGUHRxMmVoQ3JiTHVxRUdDdlNCZGxHVjIzTGZ3eGN2RElxaXhBWnJ6cFFxT21XQkpDZDZlNG90NWd4N01JaGhKNUYxVjhjM1dBeVBPWElMb3RMQlNZSHk2NDUtR2JQMGJPTVE?oc=5",
+        "source": "Visas & Voyages Algérie",
+        "publisherUrl": "https://www.visa-algerie.com/",
+        "date": "2026-12-21T14:06:16.000Z",
+        "isNew": true
       },
       {
         "title": "Tourisme en Algérie : déjà plus de visiteurs en dix mois que sur toute l’année 2025 - Algerie360",
@@ -49,7 +57,7 @@
         "source": "Algerie Eco",
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-12-05T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme : l’Algérie parmi les destinations à découvrir en 2027 selon un magazine américain - Voyagerdz",
@@ -57,15 +65,7 @@
         "source": "Voyagerdz",
         "publisherUrl": "https://voyagerdz.com/",
         "date": "2026-12-04T08:00:00.000Z",
-        "isNew": true
-      },
-      {
-        "title": "L’Algérie bondit de 182 % dans les réservations d’un célèbre voyagiste britannique - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHVRdkR0eWFNLXk2S2F4UWZ0LTJKWE93Ym1Oc1lNaVhPWnNfX1IwNHRVYTJYZW1oMy0yR24zcDlxWUhNSFIyMjdIeXBwUkEyUFRzaWotTy00YVllamtzaF9SMENnYm1oVVN6MXQyb1FYa3FMSkdVVUNUcktYNHlBRklBQ1dLb1JZRl80dDVFU2w4ZUVxSEx0M21uTUVQVlFQeTJNX2FDcGY5VnZ1Q1Jicnd4Zw?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-03T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       }
     ]
   },
@@ -120,6 +120,14 @@
           "isNew": false
         },
         {
+          "title": "Air Algérie : une promotion spéciale Ramadan 2027 avec 50 % de réduction - Voyagerdz",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEpQWk1yb3VaSjBWNl9tQ0h4SGlrTjNRQkZLRTlMM1l6Z1ZETnN4WjN1eGlIRl9fXzZCM0FYWVI1V1hnUnZHUF84RTBhMmFHX0tnbDM0b3pPRDNMNTY1b2tNYm1FTHhPdnFud3YtWllyNUJxYzAzSkhROV9LQWdzcFpkT3hjMjNzY1Q2RmpFX2RER0Z6NlE?oc=5",
+          "source": "Voyagerdz",
+          "publisherUrl": "https://voyagerdz.com/",
+          "date": "2026-11-30T08:00:00.000Z",
+          "isNew": true
+        },
+        {
           "title": "Air Algérie lance deux promotions : jusqu’à -50% sur les prix des billets - Visas & Voyages Algérie",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmFyWXhacV9JN3l5TkRscDFmZ0RjaWNDYVBfM2JiU1V0Y2NHM1ZLUEJLRXpXNmhJWWFfaGZETUpxWGM3dXB6dHBZRUpKNS1EU1c4Wl9Qbk5MTXlnT2JFZnJJcW1SNGlCNVR0NThrY0Z6emZROGM0TGd1V0swU3dtb2NzZUhkaFB1Yy1mY0ZqamZ6aVpHU3ZLWUcycUpYLU0?oc=5",
           "source": "Visas & Voyages Algérie",
@@ -141,14 +149,6 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-11-26T08:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Béjaia : l’hôtel Saldae lance une promotion automnale avec 20 % de réduction - Voyagerdz",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzaEhtdFlaLXRrclJjVmtldGJoeFhZaGU2dzdSQWFDcW5YYkZ2SjBGR3RtMmFfUVNBTGJ2NHhxOUE4Z0xsOUUzQnhkb01hN1gzY3FuSFM2Z0g5YnRqT0JUVWdtSjJKYXNHeDl6dlhaVzgzbDctQ0hkLTZR?oc=5",
-          "source": "Voyagerdz",
-          "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-11-16T08:00:00.000Z",
           "isNew": false
         }
       ]
