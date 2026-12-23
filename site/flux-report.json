@@ -1,8 +1,16 @@
 {
-  "checkedAt": "2026-12-23T02:33:22.593Z",
+  "checkedAt": "2026-12-23T10:21:36.478Z",
   "media": {
     "status": "ok",
     "items": [
+      {
+        "title": "Algériens des États-Unis : ce nouveau document facilite le voyage en Algérie avec un passeport expiré - Algerie360",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGZTZYQWx0T25vTThqakNJXzlHUjZlNElWLUJ4Nnk1M3loYy1DTTI0ZjR0Vkc3U2xmSlY4SXpHdm0xNjEyVGdmdXRidXZpX2syYU1HRzV3b2NDc0FPX1RFd19EcTJySnRtSGd2WGlGUkkwbjZ3U2dUSlEwWQ?oc=5",
+        "source": "Algerie360",
+        "publisherUrl": "https://www.algerie360.com/",
+        "date": "2026-12-22T09:19:03.000Z",
+        "isNew": true
+      },
       {
         "title": "Voyage en Algérie sans passeport ni visa : l’appel d’un député de la diaspora à Tebboune - Visas & Voyages Algérie",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazQyeWpOLXJyaVlBamE2VGpqeFI2WENDcHUxcWR3YktEUjFscHozQ0x3cHlfSGJLMFBpYmtrM1hFX3p0VS15b1JaaXNmbGJLU3FGUHRxMmVoQ3JiTHVxRUdDdlNCZGxHVjIzTGZ3eGN2RElxaXhBWnJ6cFFxT21XQkpDZDZlNG90NWd4N01JaGhKNUYxVjhjM1dBeVBPWElMb3RMQlNZSHk2NDUtR2JQMGJPTVE?oc=5",
@@ -33,14 +41,6 @@
         "source": "Visas & Voyages Algérie",
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-12-20T14:19:34.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Algérie : près de 2,5 millions de touristes étrangers en dix mois - Algerie Eco",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2NqWklkbTc2Sm5WeUV0VENCeWpxSXg0YmYtQnF1Q3ZTbXJ1QlA1YXdEV0pnT2lPWUNtbEdVQ2tEMVJrVHd4NTJiMzNtcWZ6WWFLRHpzM3FuSE5MakRnbVU2RW96MjBqYjIwcGtDRHFzYzRzY2RkNURHaG1lMFpFZlBHVTFISlN3bTl1VDFJaU11SWZjYTdtT1dMVTNnYzg?oc=5",
-        "source": "Algerie Eco",
-        "publisherUrl": "https://algerie-eco.com/",
-        "date": "2026-12-19T22:24:38.000Z",
         "isNew": false
       },
       {
@@ -149,7 +149,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-11-16T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
