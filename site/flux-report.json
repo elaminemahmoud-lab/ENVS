@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T10:21:36.478Z",
+  "checkedAt": "2026-12-23T17:27:30.528Z",
   "media": {
     "status": "ok",
     "items": [
@@ -9,14 +9,6 @@
         "source": "Algerie360",
         "publisherUrl": "https://www.algerie360.com/",
         "date": "2026-12-22T09:19:03.000Z",
-        "isNew": true
-      },
-      {
-        "title": "Voyage en Algérie sans passeport ni visa : l’appel d’un député de la diaspora à Tebboune - Visas & Voyages Algérie",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazQyeWpOLXJyaVlBamE2VGpqeFI2WENDcHUxcWR3YktEUjFscHozQ0x3cHlfSGJLMFBpYmtrM1hFX3p0VS15b1JaaXNmbGJLU3FGUHRxMmVoQ3JiTHVxRUdDdlNCZGxHVjIzTGZ3eGN2RElxaXhBWnJ6cFFxT21XQkpDZDZlNG90NWd4N01JaGhKNUYxVjhjM1dBeVBPWElMb3RMQlNZSHk2NDUtR2JQMGJPTVE?oc=5",
-        "source": "Visas & Voyages Algérie",
-        "publisherUrl": "https://www.visa-algerie.com/",
-        "date": "2026-12-21T14:06:16.000Z",
         "isNew": false
       },
       {
@@ -25,22 +17,6 @@
         "source": "Algerie360",
         "publisherUrl": "https://www.algerie360.com/",
         "date": "2026-12-21T04:40:41.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Tourisme en Algérie : près de 2,5 millions de touristes étrangers accueillis en dix mois - Voyagerdz",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUG9KNm1IQTA2NmJqeGhsZlJYaXg4eHdGWFZOQ3JUUnpQaXB3cHkzMldUYVQ5RXJxY3RlcG5yb2dXU250ZDJBYVNqUDBzRjhNNmI4eFUzOWNwQzJmcHVBOXhWckZROHJkclVqanFFdlNMN3JJMXc?oc=5",
-        "source": "Voyagerdz",
-        "publisherUrl": "https://voyagerdz.com/",
-        "date": "2026-12-20T18:43:42.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Touristes étrangers, hôtels, visas à l’arrivée : les chiffres qui illustrent l’essor du tourisme en Algérie - Visas & Voyages Algérie",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRXBuTTFPaTNQRnpsQ0tFZWJFQ084bTFxeGJTMlFrM2FONjFDTmp5ZDlCNHEtby1GMThxbnhDNHVfb1hYMnAwc09zNnYxd2dPN0p5WUREYmhDYVNmNWt6eS1VdW9uam1uRWhSeFlOUUxtVDJobGVBQjQ0NFRvcFIyU0huMXBwdGk1Y241dnlVT3N2WEpOUW1ybW9JdU9vaDR0RjZJSXJLY0VnaTdFbk9qSmRuWTJWdndwSlBRcGJYNmtMaTl2YUFvSEFRNA?oc=5",
-        "source": "Visas & Voyages Algérie",
-        "publisherUrl": "https://www.visa-algerie.com/",
-        "date": "2026-12-20T14:19:34.000Z",
         "isNew": false
       },
       {
@@ -66,6 +42,30 @@
         "publisherUrl": "https://diasporas.tsa-algerie.com/",
         "date": "2026-12-08T08:00:00.000Z",
         "isNew": false
+      },
+      {
+        "title": "Tourisme : L'Algérie parmi les 14 meilleures destinations mondiales à visiter en 2027, selon le magazine américain \"AFAR\" - Algerie Eco",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZldQNlhDVWZGN3N5ZEl0S085dXZwVjh6RW1NcUNnN1ZMU1cydjVBZmFvQjlWX0VMbHdQNFVaYXVlSVg2c3FrWE0wZXQzNmFfeHdkay00Z0lva0czOVhzUzF1cGtKOWZiT2RDdC1CSFNUbjMzOURjUUVtVGM0ZU9INWxySXZnYXlzbTBacmxUTm1TVEthVFZXajZMWVJwT2xmWnh1ZEpnNDRQQU5ua0xfbVJHLXp0WGVHSENUUVAwUUt6SEVkRnVqd1FYOW9LMEJhMXc0MjNibWZiVnNzamhzWFFTYTAzdw?oc=5",
+        "source": "Algerie Eco",
+        "publisherUrl": "https://algerie-eco.com/",
+        "date": "2026-12-05T08:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "Tourisme : l’Algérie parmi les destinations à découvrir en 2027 selon un magazine américain - Voyagerdz",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NX3l6SkpVclBlSWppQVlqQmJya2g0YkJnQm5fcHZBdzhFVEwtb3dTRF9oRF8telZBcmhsQkdHZHB4RGQzOHRVNUhxZExiWFNYcWY5TVVRd0N6UFVJRUpIWnpzTGZrNGY1dFJxVjRtcDBmMHJQYmZqTkdNMXI?oc=5",
+        "source": "Voyagerdz",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-04T08:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "L’Algérie bondit de 182 % dans les réservations d’un célèbre voyagiste britannique - Diasporas",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHVRdkR0eWFNLXk2S2F4UWZ0LTJKWE93Ym1Oc1lNaVhPWnNfX1IwNHRVYTJYZW1oMy0yR24zcDlxWUhNSFIyMjdIeXBwUkEyUFRzaWotTy00YVllamtzaF9SMENnYm1oVVN6MXQyb1FYa3FMSkdVVUNUcktYNHlBRklBQ1dLb1JZRl80dDVFU2w4ZUVxSEx0M21uTUVQVlFQeTJNX2FDcGY5VnZ1Q1Jicnd4Zw?oc=5",
+        "source": "Diasporas",
+        "publisherUrl": "https://diasporas.tsa-algerie.com/",
+        "date": "2026-12-03T08:00:00.000Z",
+        "isNew": true
       }
     ]
   },
