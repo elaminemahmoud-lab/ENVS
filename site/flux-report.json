@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T23:11:14.355Z",
+  "checkedAt": "2026-12-24T03:26:07.018Z",
   "media": {
     "status": "ok",
     "items": [
@@ -17,7 +17,7 @@
         "source": "Visas & Voyages Algérie",
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-12-21T14:06:16.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme en Algérie : déjà plus de visiteurs en dix mois que sur toute l’année 2025 - Algerie360",
@@ -60,12 +60,12 @@
         "isNew": false
       },
       {
-        "title": "Tourisme : l’Algérie parmi les destinations à découvrir en 2027 selon un magazine américain - Voyagerdz",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NX3l6SkpVclBlSWppQVlqQmJya2g0YkJnQm5fcHZBdzhFVEwtb3dTRF9oRF8telZBcmhsQkdHZHB4RGQzOHRVNUhxZExiWFNYcWY5TVVRd0N6UFVJRUpIWnpzTGZrNGY1dFJxVjRtcDBmMHJQYmZqTkdNMXI?oc=5",
-        "source": "Voyagerdz",
-        "publisherUrl": "https://voyagerdz.com/",
-        "date": "2026-12-04T08:00:00.000Z",
-        "isNew": false
+        "title": "L’Algérie bondit de 182 % dans les réservations d’un célèbre voyagiste britannique - Diasporas",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHVRdkR0eWFNLXk2S2F4UWZ0LTJKWE93Ym1Oc1lNaVhPWnNfX1IwNHRVYTJYZW1oMy0yR24zcDlxWUhNSFIyMjdIeXBwUkEyUFRzaWotTy00YVllamtzaF9SMENnYm1oVVN6MXQyb1FYa3FMSkdVVUNUcktYNHlBRklBQ1dLb1JZRl80dDVFU2w4ZUVxSEx0M21uTUVQVlFQeTJNX2FDcGY5VnZ1Q1Jicnd4Zw?oc=5",
+        "source": "Diasporas",
+        "publisherUrl": "https://diasporas.tsa-algerie.com/",
+        "date": "2026-12-03T08:00:00.000Z",
+        "isNew": true
       }
     ]
   },
@@ -125,7 +125,7 @@
           "source": "Voyagerdz",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-11-30T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie lance deux promotions : jusqu’à -50% sur les prix des billets - Visas & Voyages Algérie",
@@ -162,14 +162,6 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-20T07:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Visa pour la France : les démarches simplifiées pour les médecins d’Alger - Algerie360",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXJyVS1peHVsVlExdkotdkJFaHM1ZGYtREJBTkNLbU5neFpTV0lXZzAwa1JBaXJjaHNlM19sZmhabVFqWmY3ZnNCbnYybHA4QjFCMDN2aWFabGNTRDBhSEIwOHFBc1A1dzBNZ3NPUzJpelpwY3FLRlVnMHN4UkNNRQ?oc=5",
-          "source": "Algerie360",
-          "publisherUrl": "https://www.algerie360.com/",
-          "date": "2026-10-15T07:00:00.000Z",
           "isNew": false
         }
       ]
