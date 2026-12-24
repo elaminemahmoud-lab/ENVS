@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T18:54:07.716Z",
+  "checkedAt": "2026-12-24T23:34:20.306Z",
   "media": {
     "status": "ok",
     "items": [
@@ -9,7 +9,7 @@
         "source": "webdo",
         "publisherUrl": "https://www.webdo.tn/",
         "date": "2026-12-24T18:12:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Voyage en Algérie sans passeport ni visa : l’appel d’un député de la diaspora à Tebboune - Visas & Voyages Algérie",
@@ -163,6 +163,14 @@
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-20T07:00:00.000Z",
           "isNew": false
+        },
+        {
+          "title": "Visa pour la France : les démarches simplifiées pour les médecins d’Alger - Algerie360",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXJyVS1peHVsVlExdkotdkJFaHM1ZGYtREJBTkNLbU5neFpTV0lXZzAwa1JBaXJjaHNlM19sZmhabVFqWmY3ZnNCbnYybHA4QjFCMDN2aWFabGNTRDBhSEIwOHFBc1A1dzBNZ3NPUzJpelpwY3FLRlVnMHN4UkNNRQ?oc=5",
+          "source": "Algerie360",
+          "publisherUrl": "https://www.algerie360.com/",
+          "date": "2026-10-15T07:00:00.000Z",
+          "isNew": true
         }
       ]
     }
