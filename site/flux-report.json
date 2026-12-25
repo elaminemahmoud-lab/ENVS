@@ -1,8 +1,16 @@
 {
-  "checkedAt": "2026-12-25T06:21:47.107Z",
+  "checkedAt": "2026-12-25T14:04:54.336Z",
   "media": {
     "status": "ok",
     "items": [
+      {
+        "title": "Tourisme saharien : l’Algérie vise plus de 1,5 million de touristes étrangers d’ici 2029 - Voyager DZ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CWDRLZjdSYmt6Y1B4OVV2c183TEVjSFBfbDJ2Ty1qNkg4Zk4wdmw0ZUoxd1lrQXBhTERGalJvWV9aLVZ3elVJUEVsNC1DczY3dHltZ3ZoX0JpUUhCMnBZaVlpSWRiM0ZpVjF4WW91U3k?oc=5",
+        "source": "Voyager DZ",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-25T12:52:29.000Z",
+        "isNew": true
+      },
       {
         "title": "Tourisme : Les réservations algériennes et libyennes chutent de 29 % en Tunisie - webdo",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3J1TkN3VHBpWl9HUFlmUUliZFNyYXVHbWRsZzBoRTVUN0hBWE5wMTJUb21PeVdHNmZLTUNHa2FDRDJSZ0xKSDc0Rld0dzBJX2FyNmloRjB4Q1BPZmtIODBvSGNTMlc3b2dVUTBrWEFIYzIzaFlGZDZ5Nk5rWm4wLTdYbjBIV2dSQW9WaE1wMk1aRHUwbzJKNHFYdmdmb0xFQ21ySUlUVzJUa3k3TzQtLXNKbTJpUzVDUmI2Qm5DUW16WkFy?oc=5",
@@ -58,14 +66,6 @@
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-12-05T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Tourisme : l’Algérie parmi les destinations à découvrir en 2027 selon un magazine américain - Voyagerdz",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NX3l6SkpVclBlSWppQVlqQmJya2g0YkJnQm5fcHZBdzhFVEwtb3dTRF9oRF8telZBcmhsQkdHZHB4RGQzOHRVNUhxZExiWFNYcWY5TVVRd0N6UFVJRUpIWnpzTGZrNGY1dFJxVjRtcDBmMHJQYmZqTkdNMXI?oc=5",
-        "source": "Voyagerdz",
-        "publisherUrl": "https://voyagerdz.com/",
-        "date": "2026-12-04T08:00:00.000Z",
-        "isNew": false
       }
     ]
   },
@@ -104,12 +104,12 @@
       "status": "ok",
       "items": [
         {
-          "title": "Air Algérie : de nouveaux tarifs promotionnels entre Alger et Doha - Voyagerdz",
+          "title": "Air Algérie : de nouveaux tarifs promotionnels entre Alger et Doha - Voyager DZ",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiSzRtbHZLMzRZSTg4QWhUMFNVbDU1cEhyVGpsZ196ZjJDWjFHQXMzNllhWE00YnFZbmFDc016M05Nd2dtemgxYTE5OUF3a0xobUE1eEFMODUyekdicjdjb2V3TEVubkds?oc=5",
-          "source": "Voyagerdz",
+          "source": "Voyager DZ",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-24T18:57:27.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie lance une promotion France – Algérie avec des billets à partir de 89 € - Diasporas",
