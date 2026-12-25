@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T23:34:20.306Z",
+  "checkedAt": "2026-12-25T06:21:47.107Z",
   "media": {
     "status": "ok",
     "items": [
@@ -104,6 +104,14 @@
       "status": "ok",
       "items": [
         {
+          "title": "Air Algérie : de nouveaux tarifs promotionnels entre Alger et Doha - Voyagerdz",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiSzRtbHZLMzRZSTg4QWhUMFNVbDU1cEhyVGpsZ196ZjJDWjFHQXMzNllhWE00YnFZbmFDc016M05Nd2dtemgxYTE5OUF3a0xobUE1eEFMODUyekdicjdjb2V3TEVubkds?oc=5",
+          "source": "Voyagerdz",
+          "publisherUrl": "https://voyagerdz.com/",
+          "date": "2026-12-24T18:57:27.000Z",
+          "isNew": true
+        },
+        {
           "title": "Air Algérie lance une promotion France – Algérie avec des billets à partir de 89 € - Diasporas",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFFINWdXWlJsX2tNeHZFZlhsNmVncnUyYWJMOVM5REtOYkUwdUlkNE1DSmJweFNHOW9EOEtQMzhMOFVhWmFjdFJfT2pXRkJUYW9RT1NKeEp4X2VMbjZxMFYtUExoeDA5eHU1NTVCOFpiYjkzUFdYVmlrZFlSeFpoSUtnRUd6Yk1YTVZJSEpFLVk4MUM1MWZQQzAydWJVeTFvYTJXWFl1ZUJxUQ?oc=5",
           "source": "Diasporas",
@@ -142,14 +150,6 @@
           "publisherUrl": "https://algerie-eco.com/",
           "date": "2026-11-26T08:00:00.000Z",
           "isNew": false
-        },
-        {
-          "title": "Air Algérie casse les prix : jusqu’à 50 % de remise sur les vols internationaux - Algerie360",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2EyOWJkamFkeDk4Nk5XZDZtS0Ewby16cFJXZ19YMUI5Z1lSMmF4OTgxU29pLTFha1FxVkJGTGQxbUpCVlRya19jTUhvV1J0alFsc1lVQzJCZTRUQ2FFeHRmdWtYaWZ0ZUZ0NElkM2pCLTJ6WTF5MTJvX1N2OXo4M001Vi1ndmdCMGVjclZiVlM?oc=5",
-          "source": "Algerie360",
-          "publisherUrl": "https://www.algerie360.com/",
-          "date": "2026-11-26T08:00:00.000Z",
-          "isNew": false
         }
       ]
     },
@@ -170,7 +170,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-15T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     }
