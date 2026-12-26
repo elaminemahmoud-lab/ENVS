@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T00:12:37.236Z",
+  "checkedAt": "2026-12-26T06:08:37.020Z",
   "media": {
     "status": "ok",
     "items": [
@@ -65,7 +65,7 @@
         "source": "Algerie Eco",
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-12-05T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       }
     ]
   },
@@ -77,7 +77,7 @@
         "url": "https://mastodon.social/@fionnbharr/117849032447765402",
         "source": "FinbarrF",
         "date": "2026-12-25T21:18:47.346Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Un camion volé, deux routiers dans le Sahara : Route Algéricaine sort en salles le 16 décembre. ➡️ https://www. actu-alt-plus.com/r/48073/epsi lon # CultureTendances # Algérie # Cinéma # Culture",
@@ -124,7 +124,7 @@
           "source": "Voyager DZ",
           "publisherUrl": "https://voyagerdz.com/",
           "date": "2026-12-17T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Air Algérie lance une promotion France – Algérie avec des billets à partir de 89 € - Diasporas",
@@ -178,6 +178,14 @@
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-15T07:00:00.000Z",
           "isNew": false
+        },
+        {
+          "title": "Voyager sans visa en 2027 : une nouvelle destination accessible aux Algériens - Algerie360",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LQ3U0bWhVUkMxcldhTlBvMWxmX204OFRNZW1ZSG5rQ0dxQ0w1X3NVak9MMU9FcG81WjRiM0VuUEZWeEtvVHJuVGsxR3Y5WC1XQ1pPcC1FczhqNlFsa2YyTS1mNTdmc1htcmhuTVBxQ1pLYWgw?oc=5",
+          "source": "Algerie360",
+          "publisherUrl": "https://www.algerie360.com/",
+          "date": "2026-10-06T07:00:00.000Z",
+          "isNew": true
         }
       ]
     }
