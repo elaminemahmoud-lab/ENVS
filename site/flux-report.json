@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T06:08:37.020Z",
+  "checkedAt": "2026-12-26T13:23:25.031Z",
   "media": {
     "status": "ok",
     "items": [
@@ -151,11 +151,11 @@
           "isNew": false
         },
         {
-          "title": "Promotion spéciale hiver d’Air Algérie : jusqu’à 50 % de réduction - Voyagerdz",
+          "title": "Promotion spéciale hiver d’Air Algérie : jusqu’à 50 % de réduction - Voyager DZ",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54enJ2X1FSTko0bGlkNGFqNTlfaE1lUlduTXVjYzUxTTViVjVyUEJrRFNBMHVvcE1QeC1laWpsdWcxTkR6bktFaDhaZkdLTXJpbVBqTHNoTnlDaFVEVVVaMVZaellLX0w0M043NmQwaTRuSkgxSmQ0?oc=5",
-          "source": "Voyagerdz",
+          "source": "Voyager DZ",
           "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-11-26T12:46:52.000Z",
+          "date": "2026-11-27T08:00:00.000Z",
           "isNew": false
         }
       ]
@@ -185,7 +185,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-06T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     }
