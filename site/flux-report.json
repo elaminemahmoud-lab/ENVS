@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-27T01:39:51.699Z",
+  "checkedAt": "2026-12-27T08:58:14.451Z",
   "media": {
-    "status": "ok",
+    "status": "error",
     "items": [
       {
         "title": "Tourisme en Algérie : un nouveau cap franchi en 2026 - Algerie360",
@@ -104,11 +104,11 @@
   },
   "topics": {
     "technologie": {
-      "status": "ok",
+      "status": "error",
       "items": []
     },
     "commerciale": {
-      "status": "ok",
+      "status": "error",
       "items": [
         {
           "title": "Air Algérie : de nouveaux tarifs promotionnels entre Alger et Doha - Voyager DZ",
@@ -161,7 +161,7 @@
       ]
     },
     "societale": {
-      "status": "ok",
+      "status": "error",
       "items": [
         {
           "title": "Visa à l’arrivée à Djanet : les 5 étapes et les tarifs pour visiter le Sahara algérien - Algerie360",
