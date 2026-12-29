@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T19:12:15.711Z",
+  "checkedAt": "2026-12-29T02:30:42.067Z",
   "media": {
     "status": "ok",
     "items": [
@@ -9,7 +9,7 @@
         "source": "Visas & Voyages Algérie",
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-12-28T08:30:55.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "« Alger est une ville pour les Algériens » : une Britannique raconte son voyage en Algérie - Visas & Voyages Algérie",
@@ -18,14 +18,6 @@
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-12-27T20:00:31.000Z",
         "isNew": false
-      },
-      {
-        "title": "Tunisie : 2,25 millions de touristes algériens jusqu’en septembre, 94 % arrivent par voie terrestre - Voyager DZ",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xRUoybFdEbDVHUDZfbnZFeFlNZkFjMjloYnlnZm5Fb05lazJtOXozUEVHWTBoYjgzVy02eGczeG03SW1yZWswODR4YV9LRXJTQjJmZEN3Z0R4NGtUYS1aTlhqZHl1Yi1mUDdQWXlqU0R3THBQeXdvb2N3WHVJVzQ?oc=5",
-        "source": "Voyager DZ",
-        "publisherUrl": "https://voyagerdz.com/",
-        "date": "2026-12-26T10:47:54.000Z",
-        "isNew": true
       },
       {
         "title": "Tourisme en Algérie : un nouveau cap franchi en 2026 - Algerie360",
@@ -49,7 +41,7 @@
         "source": "webdo",
         "publisherUrl": "https://www.webdo.tn/",
         "date": "2026-12-24T18:12:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme en Algérie : déjà plus de visiteurs en dix mois que sur toute l’année 2025 - Algerie360",
@@ -66,6 +58,14 @@
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-12-18T08:00:00.000Z",
         "isNew": false
+      },
+      {
+        "title": "Air Algérie : Mascate et Séoul, deux nouvelles possibilités de voyage via Doha - Algerie Eco",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOGc1dGZvdTExUkRZWTdDX250RnFmdWU2dnE0MzRMMm01OW5zeHZHa0tmRWkweldScGlsZjFnSEVtdlM0ZUNzSHQwNWR5UXZVQVpsUW5vb2xhSmFTTTQtcFZDZ2gwVjBILUUyRmRtM1JkeUdaQk9xZnZCdmVJS1gzcXpVcDh6RDd4X3BnbE5vQTdzMUR0WDBXUDhEY0dPMzFSWmQtU2p6eTZfcXJUQWhDZQ?oc=5",
+        "source": "Algerie Eco",
+        "publisherUrl": "https://algerie-eco.com/",
+        "date": "2026-12-09T08:00:00.000Z",
+        "isNew": true
       }
     ]
   },
@@ -156,7 +156,7 @@
           "source": "Visas & Voyages Algérie",
           "publisherUrl": "https://www.visa-algerie.com/",
           "date": "2026-11-26T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
