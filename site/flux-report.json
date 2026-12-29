@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T11:16:17.025Z",
+  "checkedAt": "2026-12-29T18:55:38.726Z",
   "media": {
     "status": "ok",
     "items": [
@@ -20,19 +20,19 @@
         "isNew": false
       },
       {
+        "title": "Tunisie : 2,25 millions de touristes algériens jusqu’en septembre, 94 % arrivent par voie terrestre - Voyager DZ",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xRUoybFdEbDVHUDZfbnZFeFlNZkFjMjloYnlnZm5Fb05lazJtOXozUEVHWTBoYjgzVy02eGczeG03SW1yZWswODR4YV9LRXJTQjJmZEN3Z0R4NGtUYS1aTlhqZHl1Yi1mUDdQWXlqU0R3THBQeXdvb2N3WHVJVzQ?oc=5",
+        "source": "Voyager DZ",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-26T10:47:54.000Z",
+        "isNew": true
+      },
+      {
         "title": "Tourisme en Algérie : un nouveau cap franchi en 2026 - Algerie360",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfaDZwVDN3NklTNUZ6WE9LZTl3UHRMYnYtMkY0cHFjZDk0cXN1VElrOEFfUm9nMjFRVU9RYjIwOWJnOTFOYzZ1c2pFN0ZVYnYzYWM4YmRNc0xkcGNvNHhwTUJXcDFEVkpaeUxIcG9HRmlGUGRPdE0wVA?oc=5",
         "source": "Algerie360",
         "publisherUrl": "https://www.algerie360.com/",
         "date": "2026-12-25T17:19:33.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Tourisme saharien : l’Algérie vise plus de 1,5 million de touristes étrangers d’ici 2029 - Voyager DZ",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CWDRLZjdSYmt6Y1B4OVV2c183TEVjSFBfbDJ2Ty1qNkg4Zk4wdmw0ZUoxd1lrQXBhTERGalJvWV9aLVZ3elVJUEVsNC1DczY3dHltZ3ZoX0JpUUhCMnBZaVlpSWRiM0ZpVjF4WW91U3k?oc=5",
-        "source": "Voyager DZ",
-        "publisherUrl": "https://voyagerdz.com/",
-        "date": "2026-12-25T12:52:29.000Z",
         "isNew": false
       },
       {
@@ -48,7 +48,7 @@
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSa3FjOXNSaHZMLTV1U2tYQzNJaFNwSTVMMXRGS3I0UXdMMk1ydDBQSlFERGtsZFhvOTFDdm1PYnJ5TXpsNkIycm9mREZhRU92NlBMMjJzd183OFJ2ajlHMVdDQVpBODg0RjJPOEFQbkFCaVFlRll4dE91a1c?oc=5",
         "source": "Algerie360",
         "publisherUrl": "https://www.algerie360.com/",
-        "date": "2026-12-21T04:40:41.000Z",
+        "date": "2026-12-21T08:00:00.000Z",
         "isNew": false
       },
       {
@@ -104,20 +104,12 @@
   },
   "topics": {
     "technologie": {
-      "status": "error",
+      "status": "ok",
       "items": []
     },
     "commerciale": {
       "status": "ok",
       "items": [
-        {
-          "title": "Air Algérie : de nouveaux tarifs promotionnels entre Alger et Doha - Voyager DZ",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiSzRtbHZLMzRZSTg4QWhUMFNVbDU1cEhyVGpsZ196ZjJDWjFHQXMzNllhWE00YnFZbmFDc016M05Nd2dtemgxYTE5OUF3a0xobUE1eEFMODUyekdicjdjb2V3TEVubkds?oc=5",
-          "source": "Voyager DZ",
-          "publisherUrl": "https://voyagerdz.com/",
-          "date": "2026-12-24T18:57:27.000Z",
-          "isNew": false
-        },
         {
           "title": "Air Algérie lance une promotion France – Algérie avec des billets à partir de 89 € - Diasporas",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFFINWdXWlJsX2tNeHZFZlhsNmVncnUyYWJMOVM5REtOYkUwdUlkNE1DSmJweFNHOW9EOEtQMzhMOFVhWmFjdFJfT2pXRkJUYW9RT1NKeEp4X2VMbjZxMFYtUExoeDA5eHU1NTVCOFpiYjkzUFdYVmlrZFlSeFpoSUtnRUd6Yk1YTVZJSEpFLVk4MUM1MWZQQzAydWJVeTFvYTJXWFl1ZUJxUQ?oc=5",
@@ -157,6 +149,14 @@
           "publisherUrl": "https://www.visa-algerie.com/",
           "date": "2026-11-26T08:00:00.000Z",
           "isNew": false
+        },
+        {
+          "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdUZGFObmRIOWQyYzd0RHdJUjNtaGZvcmZuaTJlMnBBcXBjLU1iN3F1Q2JnUHZxQWo3cEtXM3NTMDByOHhWMm5IT2JnR2hodjdGeVhFZ0NHVDFJckY1WHBhYmZ0bldNRXhrby1RM3NIY0FuUXY3cTM4VkhULXZxOHhpeFBlWHIzTjVlZEt2TUVSTFNmS3hXbXl1QnMyNWhqZ0VZeXpoeW4?oc=5",
+          "source": "Algerie Eco",
+          "publisherUrl": "https://algerie-eco.com/",
+          "date": "2026-11-26T08:00:00.000Z",
+          "isNew": true
         }
       ]
     },
@@ -177,7 +177,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-18T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Visa pour la France : les démarches simplifiées pour les médecins d’Alger - Algerie360",
@@ -193,7 +193,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-08T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         },
         {
           "title": "Voyager sans visa en 2027 : une nouvelle destination accessible aux Algériens - Algerie360",
@@ -201,7 +201,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-06T07:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     }
