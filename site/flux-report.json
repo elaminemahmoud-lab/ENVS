@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T16:16:03.978Z",
+  "checkedAt": "2026-12-30T22:13:11.423Z",
   "media": {
     "status": "ok",
     "items": [
@@ -9,7 +9,7 @@
         "source": "Voyager DZ",
         "publisherUrl": "https://voyagerdz.com/",
         "date": "2026-12-30T16:06:59.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "« Sahara d’exception » : projet touristique né du coup de cœur d’une Franco-Algérienne - Visas & Voyages Algérie",
@@ -33,7 +33,7 @@
         "source": "Voyager DZ",
         "publisherUrl": "https://voyagerdz.com/",
         "date": "2026-12-26T10:47:54.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme en Algérie : un nouveau cap franchi en 2026 - Algerie360",
@@ -142,7 +142,7 @@
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-11-26T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
