@@ -1,8 +1,16 @@
 {
-  "checkedAt": "2026-12-30T08:00:04.729Z",
+  "checkedAt": "2026-12-30T16:16:03.978Z",
   "media": {
     "status": "ok",
     "items": [
+      {
+        "title": "Tourisme : le Jardin d’Essai d’Alger élu meilleur jardin botanique au monde - Voyager DZ",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBNFF6QWcxWERDVlFhMXdlXzJMZUhDUFROb2V6dVNyTDhYU25RbHN5OHJ5UGpzMkZKTzdta2VBcnhJaWdaN0c3ZGVoenpxTlBneWxZVWxpa2FmZkpwcGR4c3F3X2w3SEUySldIWk5ibERGcFE?oc=5",
+        "source": "Voyager DZ",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-30T16:06:59.000Z",
+        "isNew": true
+      },
       {
         "title": "« Sahara d’exception » : projet touristique né du coup de cœur d’une Franco-Algérienne - Visas & Voyages Algérie",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMm1BYUJYR3JPWUZTa2tJTHM1bXJnME15cjVYT0szMkpPNnpxdlRNczV4VGFTZDRGNUZkN094ekQwZkNOWEtHNjRtZ2R4eFZEOFRJOTNTZ3BMYm4wMWpoS2V3ZFlYWnUtck05N1JpOGYtWlJaZGljMWUtaEktdHhtQTd6a25DUURZS3RrZU90dUxJVWxITmJWWUQwcUdvM1dNekNYc01VdFV0QjlSVXNpMmpWOVc?oc=5",
@@ -18,6 +26,14 @@
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2026-12-27T20:00:31.000Z",
         "isNew": false
+      },
+      {
+        "title": "Tunisie : 2,25 millions de touristes algériens jusqu’en septembre, 94 % arrivent par voie terrestre - Voyager DZ",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xRUoybFdEbDVHUDZfbnZFeFlNZkFjMjloYnlnZm5Fb05lazJtOXozUEVHWTBoYjgzVy02eGczeG03SW1yZWswODR4YV9LRXJTQjJmZEN3Z0R4NGtUYS1aTlhqZHl1Yi1mUDdQWXlqU0R3THBQeXdvb2N3WHVJVzQ?oc=5",
+        "source": "Voyager DZ",
+        "publisherUrl": "https://voyagerdz.com/",
+        "date": "2026-12-26T10:47:54.000Z",
+        "isNew": true
       },
       {
         "title": "Tourisme en Algérie : un nouveau cap franchi en 2026 - Algerie360",
@@ -50,22 +66,6 @@
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-12-09T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Tourisme : l'Algérie recommandée par le média irlandais RTÉ pour 2027 - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXhGZHhMc3lhSFRtSEx6MThNQ1EycE5HN05TNm1CSjVKVWdfcnhMcW9OeVhxdnB6Y2h2cXRRdl85SnFXQ2FhV3J3bEV4M0s2alctZE9DNmZTU1NKSHpJOHJQM2x2c2FqT3g2dVF3T0tLdUtMTnpVRTM0OUdpTDhiMU1acVV5S2tzTjN5eDhac2tRWC1TbGc?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-08T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Algeria Tourism Guide (ATG) : la plateforme qui veut faciliter les séjours en Algérie - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGI0THY1a0hyR3BqQ2UwaW1TbzBQa0lTMjdCYXRnbUY2UE0zRngxREFyX21GNkdRYUdkX2RKUGlSc0ZzRnVtVWcySnpheTFMdmEzc1BDeEhDcEc2MjJfdlFVLVlvVXlYVGNDdGItVmhrUFMzQjlIbkNUU2pVRWNseTBHRFp6V0hVNGk4YjVKal84c0NsX3ltcldYT0NUUjc0dGVfQmVRdlVsRTk3VU9xMzBfOHhDLWp6NEFuZ3B4TEVLX0lmbWc?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-08T08:00:00.000Z",
-        "isNew": false
       }
     ]
   },
@@ -84,13 +84,6 @@
         "url": "https://mastodon.social/@actualtplus/117784743970293267",
         "source": "Actu Alt Plus",
         "date": "2026-12-14T12:49:23.023Z",
-        "isNew": false
-      },
-      {
-        "title": "Sahara occidental, le conflit sans fin https://www. monde-diplomatique.fr/2026/12/ BAQUE/70284",
-        "url": "https://www.monde-diplomatique.fr/2026/12/BAQUE/70284",
-        "source": "Le Monde diplomatique [Unofficial]",
-        "date": "2026-12-02T16:37:14.129Z",
         "isNew": false
       }
     ]
@@ -144,12 +137,12 @@
           "isNew": false
         },
         {
-          "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdUZGFObmRIOWQyYzd0RHdJUjNtaGZvcmZuaTJlMnBBcXBjLU1iN3F1Q2JnUHZxQWo3cEtXM3NTMDByOHhWMm5IT2JnR2hodjdGeVhFZ0NHVDFJckY1WHBhYmZ0bldNRXhrby1RM3NIY0FuUXY3cTM4VkhULXZxOHhpeFBlWHIzTjVlZEt2TUVSTFNmS3hXbXl1QnMyNWhqZ0VZeXpoeW4?oc=5",
-          "source": "Algerie Eco",
-          "publisherUrl": "https://algerie-eco.com/",
+          "title": "Air Algérie casse les prix : jusqu’à 50 % de remise sur les vols internationaux - Algerie360",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2EyOWJkamFkeDk4Nk5XZDZtS0Ewby16cFJXZ19YMUI5Z1lSMmF4OTgxU29pLTFha1FxVkJGTGQxbUpCVlRya19jTUhvV1J0alFsc1lVQzJCZTRUQ2FFeHRmdWtYaWZ0ZUZ0NElkM2pCLTJ6WTF5MTJvX1N2OXo4M001Vi1ndmdCMGVjclZiVlM?oc=5",
+          "source": "Algerie360",
+          "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-11-26T08:00:00.000Z",
-          "isNew": false
+          "isNew": true
         }
       ]
     },
@@ -173,27 +166,11 @@
           "isNew": false
         },
         {
-          "title": "Portail France-Visas : Capago Algérie annonce une suspension temporaire, plusieurs services impactés - Algerie360",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HejlmSUVXZ3k5c085MlNLTUtyRVFQSEdYWWxhUks0N013cGktVmZldDdkbXVwWVJxYkpiTnhYOG1HcGpjYnduOWJlRWoyM1RzUy16bkNwb0FWejUwZzg5Q0hMSmNmQ1EtMUFuOW9qWGZhZzB0a0hRN253?oc=5",
-          "source": "Algerie360",
-          "publisherUrl": "https://www.algerie360.com/",
-          "date": "2026-10-18T07:00:00.000Z",
-          "isNew": false
-        },
-        {
           "title": "Visa pour la France : les démarches simplifiées pour les médecins d’Alger - Algerie360",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXJyVS1peHVsVlExdkotdkJFaHM1ZGYtREJBTkNLbU5neFpTV0lXZzAwa1JBaXJjaHNlM19sZmhabVFqWmY3ZnNCbnYybHA4QjFCMDN2aWFabGNTRDBhSEIwOHFBc1A1dzBNZ3NPUzJpelpwY3FLRlVnMHN4UkNNRQ?oc=5",
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-10-15T07:00:00.000Z",
-          "isNew": false
-        },
-        {
-          "title": "Visa à l’arrivée en Algérie : une baisse des prix se profile pour 2027 - Algerie360",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hbHVvUjBOa2dpOHlIMlFoU2pmaTRybFBUNVpncXBrWk05WVVSWDF3b2hKcE9NQ1RnallzZmFBNEF4SXgtSjZvNXFUVFAyaXQwUC0tSHBUYlowZ3ktbXhTM3IzR25vSUdMVHc?oc=5",
-          "source": "Algerie360",
-          "publisherUrl": "https://www.algerie360.com/",
-          "date": "2026-10-08T07:00:00.000Z",
           "isNew": false
         }
       ]
