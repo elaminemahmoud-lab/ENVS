@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T11:13:06.669Z",
+  "checkedAt": "2026-12-31T18:51:48.485Z",
   "sources": [
     {
       "name": "Ziguade Travel",
@@ -13,21 +13,21 @@
       "url": "https://www.algerie-tours.com/nos-circuits/",
       "kind": "Circuits",
       "group": "agences",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "name": "Algérie Tours · Oran et Alger",
       "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
       "kind": "Circuit",
       "group": "agences",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "name": "Algérie Tours · Aurès et oasis",
       "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
       "kind": "Circuit",
       "group": "agences",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "name": "Essendilène Voyages",
@@ -84,7 +84,7 @@
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
       "kind": "Innovation",
       "group": "technologie",
-      "status": "changed"
+      "status": "unchanged"
     },
     {
       "name": "France Diplomatie · Entrée en Algérie",
@@ -103,6 +103,16 @@
   ],
   "changes": [
     {
+      "name": "Nomade Aventure · Algérie",
+      "url": "https://www.nomade-aventure.com/voyage-algerie",
+      "at": "2026-12-31T18:51:48.485Z"
+    },
+    {
+      "name": "TourRadar · Algérie",
+      "url": "https://www.tourradar.com/d/algeria",
+      "at": "2026-12-31T18:51:48.485Z"
+    },
+    {
       "name": "APS · Innovation touristique",
       "url": "https://www.aps.dz/fr/algerie/education-et-technologie/mvawk748-concours-national-de-la-meilleure-innovation-touristique-intelligente-11-projets-primes",
       "at": "2026-12-31T11:13:06.669Z"
@@ -240,16 +250,6 @@
     {
       "name": "TourRadar · Algérie",
       "url": "https://www.tourradar.com/d/algeria",
-      "at": "2026-12-29T18:55:12.164Z"
-    },
-    {
-      "name": "Algérie Tours · Aurès et oasis",
-      "url": "https://www.algerie-tours.com/circuit-aures-et-oasis-dalgerie/",
-      "at": "2026-12-29T18:55:12.164Z"
-    },
-    {
-      "name": "Algérie Tours · Oran et Alger",
-      "url": "https://www.algerie-tours.com/circuit-culturel-oran-et-alger/",
       "at": "2026-12-29T18:55:12.164Z"
     }
   ]
