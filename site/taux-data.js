@@ -1,1 +1,1 @@
-window.sahraRate = {"rate":150.4338,"date":"2026-11-20","source":"https://www.bank-of-algeria.dz/taux-de-change-journalier/","checkedAt":"2026-12-31T02:49:33.941Z","status":"error","error":"fetch failed"};
+window.sahraRate = {"rate":150.4338,"date":"2026-11-20","source":"https://www.bank-of-algeria.dz/taux-de-change-journalier/","checkedAt":"2026-12-31T11:13:04.940Z","status":"error","error":"fetch failed"};
