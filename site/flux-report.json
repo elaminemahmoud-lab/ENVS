@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T08:31:23.588Z",
+  "checkedAt": "2027-01-01T17:34:48.577Z",
   "media": {
     "status": "ok",
     "items": [
@@ -36,6 +36,14 @@
         "isNew": false
       },
       {
+        "title": "Tourisme en Algérie : un nouveau cap franchi en 2026 - Algerie360",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfaDZwVDN3NklTNUZ6WE9LZTl3UHRMYnYtMkY0cHFjZDk0cXN1VElrOEFfUm9nMjFRVU9RYjIwOWJnOTFOYzZ1c2pFN0ZVYnYzYWM4YmRNc0xkcGNvNHhwTUJXcDFEVkpaeUxIcG9HRmlGUGRPdE0wVA?oc=5",
+        "source": "Algerie360",
+        "publisherUrl": "https://www.algerie360.com/",
+        "date": "2026-12-25T17:19:33.000Z",
+        "isNew": true
+      },
+      {
         "title": "Tourisme en Algérie : déjà plus de visiteurs en dix mois que sur toute l’année 2025 - Algerie360",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSa3FjOXNSaHZMLTV1U2tYQzNJaFNwSTVMMXRGS3I0UXdMMk1ydDBQSlFERGtsZFhvOTFDdm1PYnJ5TXpsNkIycm9mREZhRU92NlBMMjJzd183OFJ2ajlHMVdDQVpBODg0RjJPOEFQbkFCaVFlRll4dE91a1c?oc=5",
         "source": "Algerie360",
@@ -58,20 +66,19 @@
         "publisherUrl": "https://algerie-eco.com/",
         "date": "2026-12-09T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Tourisme : l'Algérie recommandée par le média irlandais RTÉ pour 2027 - Diasporas",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXhGZHhMc3lhSFRtSEx6MThNQ1EycE5HN05TNm1CSjVKVWdfcnhMcW9OeVhxdnB6Y2h2cXRRdl85SnFXQ2FhV3J3bEV4M0s2alctZE9DNmZTU1NKSHpJOHJQM2x2c2FqT3g2dVF3T0tLdUtMTnpVRTM0OUdpTDhiMU1acVV5S2tzTjN5eDhac2tRWC1TbGc?oc=5",
-        "source": "Diasporas",
-        "publisherUrl": "https://diasporas.tsa-algerie.com/",
-        "date": "2026-12-08T08:00:00.000Z",
-        "isNew": false
       }
     ]
   },
   "social": {
     "status": "ok",
     "items": [
+      {
+        "title": "1 January 1927 Luxor: the tomb of Tutankhamun is open to visitors for the first time. Tourists can now see where the young pharaoh rested for more than 3,000 years. # todayhundredyearsago # history # Tutankhamun # Egypt # Archaeology",
+        "url": "https://mastodon.social/@yearsago/117887336760084631",
+        "source": "Today 100 Years Ago",
+        "date": "2027-01-01T15:40:04.850Z",
+        "isNew": true
+      },
       {
         "title": "Un camion volé, deux routiers dans le Sahara : Route Algéricaine sort en salles le 16 décembre. ➡️ https://www. actu-alt-plus.com/r/48073/epsi lon # CultureTendances # Algérie # Cinéma # Culture",
         "url": "https://epsilon.social/@ActuAltPlus/117784744221030360",
@@ -96,14 +103,6 @@
     "commerciale": {
       "status": "ok",
       "items": [
-        {
-          "title": "Air Algérie lance une promotion France – Algérie avec des billets à partir de 89 € - Diasporas",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdFFINWdXWlJsX2tNeHZFZlhsNmVncnUyYWJMOVM5REtOYkUwdUlkNE1DSmJweFNHOW9EOEtQMzhMOFVhWmFjdFJfT2pXRkJUYW9RT1NKeEp4X2VMbjZxMFYtUExoeDA5eHU1NTVCOFpiYjkzUFdYVmlrZFlSeFpoSUtnRUd6Yk1YTVZJSEpFLVk4MUM1MWZQQzAydWJVeTFvYTJXWFl1ZUJxUQ?oc=5",
-          "source": "Diasporas",
-          "publisherUrl": "https://diasporas.tsa-algerie.com/",
-          "date": "2026-12-17T08:00:00.000Z",
-          "isNew": false
-        },
         {
           "title": "Ramadan 2027 : Air Algérie casse les prix pour la diaspora - Visas & Voyages Algérie",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObTlvZWI4Mm41RjdGeU03elBmbGZfZ2RZU1h4dEFoQ0NZUVM1QW80VGtOZzJ5TnQySS11MDVOYTZxWjNXVGRSbjVzUzVDb2NXWDBRRnpZMm4yYXZZZmxtYU5tMlFrQTdyMG9WeW5uaTl0ZlhnRG10MnNUVHQ2NGZlM2FwWEpKYnJic2ZPMHB5cw?oc=5",
@@ -137,12 +136,20 @@
           "isNew": false
         },
         {
+          "title": "Air Algérie : deux promotions sur les billets à destination de l’Algérie - Algerie Eco",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTdUZGFObmRIOWQyYzd0RHdJUjNtaGZvcmZuaTJlMnBBcXBjLU1iN3F1Q2JnUHZxQWo3cEtXM3NTMDByOHhWMm5IT2JnR2hodjdGeVhFZ0NHVDFJckY1WHBhYmZ0bldNRXhrby1RM3NIY0FuUXY3cTM4VkhULXZxOHhpeFBlWHIzTjVlZEt2TUVSTFNmS3hXbXl1QnMyNWhqZ0VZeXpoeW4?oc=5",
+          "source": "Algerie Eco",
+          "publisherUrl": "https://algerie-eco.com/",
+          "date": "2026-11-26T08:00:00.000Z",
+          "isNew": true
+        },
+        {
           "title": "Air Algérie casse les prix : jusqu’à 50 % de remise sur les vols internationaux - Algerie360",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2EyOWJkamFkeDk4Nk5XZDZtS0Ewby16cFJXZ19YMUI5Z1lSMmF4OTgxU29pLTFha1FxVkJGTGQxbUpCVlRya19jTUhvV1J0alFsc1lVQzJCZTRUQ2FFeHRmdWtYaWZ0ZUZ0NElkM2pCLTJ6WTF5MTJvX1N2OXo4M001Vi1ndmdCMGVjclZiVlM?oc=5",
           "source": "Algerie360",
           "publisherUrl": "https://www.algerie360.com/",
           "date": "2026-11-26T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
