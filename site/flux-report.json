@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T23:49:49.086Z",
+  "checkedAt": "2027-01-02T06:40:59.128Z",
   "media": {
     "status": "ok",
     "items": [
@@ -9,7 +9,7 @@
         "source": "Visas & Voyages Algérie",
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2027-01-01T10:30:26.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Voyage : l’Algérie parmi les 15 destinations incontournables de 2027 d’un média émirati - Visas & Voyages Algérie",
@@ -17,7 +17,7 @@
         "source": "Visas & Voyages Algérie",
         "publisherUrl": "https://www.visa-algerie.com/",
         "date": "2027-01-01T08:25:47.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Tourisme : le Jardin d’Essai d’Alger élu meilleur jardin botanique au monde - Voyager DZ",
@@ -149,7 +149,7 @@
           "source": "Visas & Voyages Algérie",
           "publisherUrl": "https://www.visa-algerie.com/",
           "date": "2026-11-17T08:00:00.000Z",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
